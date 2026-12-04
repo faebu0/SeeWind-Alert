@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T08:00",
+ "stand": "2026-12-05T08:00",
  "kriterien": {
   "minWindKn": 11,
   "minGustKn": 16,
@@ -12,138 +12,12 @@
  "reihen": {
   "thun-gwatt": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 276,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 3,
-    "boe": 5,
-    "grad": 274,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 4,
-    "grad": 276,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 4,
-    "grad": 291,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 1,
-    "boe": 4,
-    "grad": 309,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 4,
-    "grad": 324,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 3,
-    "grad": 315,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 1,
-    "boe": 3,
-    "grad": 301,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 2,
-    "boe": 3,
-    "grad": 300,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 4,
-    "grad": 246,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 3,
-    "grad": 259,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 4,
-    "grad": 275,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 274,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 3,
-    "boe": 6,
-    "grad": 259,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
     "wind": 2,
-    "boe": 4,
-    "grad": 306,
+    "boe": 5,
+    "grad": 291,
     "modell": "ch1"
    },
    {
@@ -152,7 +26,7 @@
     "stunde": 9,
     "wind": 3,
     "boe": 5,
-    "grad": 304,
+    "grad": 300,
     "modell": "ch1"
    },
    {
@@ -161,25 +35,25 @@
     "stunde": 10,
     "wind": 2,
     "boe": 6,
-    "grad": 302,
+    "grad": 301,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
-    "wind": 2,
-    "boe": 4,
-    "grad": 339,
+    "wind": 1,
+    "boe": 5,
+    "grad": 321,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T12:00",
     "datum": "2026-12-05",
     "stunde": 12,
-    "wind": 4,
-    "boe": 7,
-    "grad": 311,
+    "wind": 3,
+    "boe": 6,
+    "grad": 310,
     "modell": "ch1"
    },
    {
@@ -187,18 +61,18 @@
     "datum": "2026-12-05",
     "stunde": 13,
     "wind": 2,
-    "boe": 5,
-    "grad": 324,
+    "boe": 7,
+    "grad": 315,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T14:00",
     "datum": "2026-12-05",
     "stunde": 14,
-    "wind": 2,
+    "wind": 3,
     "boe": 5,
     "grad": 315,
-    "modell": "ch2"
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
@@ -206,35 +80,35 @@
     "stunde": 15,
     "wind": 3,
     "boe": 6,
-    "grad": 313,
-    "modell": "ch2"
+    "grad": 310,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
     "wind": 3,
-    "boe": 6,
-    "grad": 321,
-    "modell": "ch2"
+    "boe": 5,
+    "grad": 282,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
     "wind": 2,
-    "boe": 5,
-    "grad": 322,
-    "modell": "ch2"
+    "boe": 4,
+    "grad": 253,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
-    "wind": 2,
-    "boe": 4,
-    "grad": 318,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 5,
+    "grad": 222,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
@@ -242,33 +116,33 @@
     "stunde": 19,
     "wind": 3,
     "boe": 5,
-    "grad": 315,
-    "modell": "ch2"
+    "grad": 225,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 302,
-    "modell": "ch2"
+    "wind": 2,
+    "boe": 4,
+    "grad": 239,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 3,
-    "boe": 5,
-    "grad": 307,
-    "modell": "ch2"
+    "wind": 2,
+    "boe": 4,
+    "grad": 261,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
     "wind": 3,
-    "boe": 6,
+    "boe": 5,
     "grad": 321,
     "modell": "ch2"
    },
@@ -276,9 +150,9 @@
     "zeit": "2026-12-06T09:00",
     "datum": "2026-12-06",
     "stunde": 9,
-    "wind": 3,
+    "wind": 2,
     "boe": 5,
-    "grad": 326,
+    "grad": 323,
     "modell": "ch2"
    },
    {
@@ -287,16 +161,16 @@
     "stunde": 10,
     "wind": 3,
     "boe": 5,
-    "grad": 324,
+    "grad": 320,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T11:00",
     "datum": "2026-12-06",
     "stunde": 11,
-    "wind": 3,
-    "boe": 6,
-    "grad": 317,
+    "wind": 4,
+    "boe": 7,
+    "grad": 311,
     "modell": "ch2"
    },
    {
@@ -314,169 +188,169 @@
     "stunde": 13,
     "wind": 3,
     "boe": 4,
-    "grad": 320,
+    "grad": 318,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 3,
-    "boe": 5,
-    "grad": 315,
+    "wind": 2,
+    "boe": 4,
+    "grad": 319,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T15:00",
     "datum": "2026-12-06",
     "stunde": 15,
+    "wind": 2,
+    "boe": 4,
+    "grad": 319,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T16:00",
+    "datum": "2026-12-06",
+    "stunde": 16,
+    "wind": 2,
+    "boe": 4,
+    "grad": 315,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T17:00",
+    "datum": "2026-12-06",
+    "stunde": 17,
+    "wind": 3,
+    "boe": 5,
+    "grad": 321,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T18:00",
+    "datum": "2026-12-06",
+    "stunde": 18,
+    "wind": 5,
+    "boe": 7,
+    "grad": 318,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T19:00",
+    "datum": "2026-12-06",
+    "stunde": 19,
+    "wind": 4,
+    "boe": 6,
+    "grad": 319,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T20:00",
+    "datum": "2026-12-06",
+    "stunde": 20,
+    "wind": 3,
+    "boe": 5,
+    "grad": 339,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T21:00",
+    "datum": "2026-12-06",
+    "stunde": 21,
+    "wind": 3,
+    "boe": 5,
+    "grad": 328,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T08:00",
+    "datum": "2026-12-07",
+    "stunde": 8,
+    "wind": 4,
+    "boe": 8,
+    "grad": 332,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T09:00",
+    "datum": "2026-12-07",
+    "stunde": 9,
+    "wind": 3,
+    "boe": 7,
+    "grad": 339,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T10:00",
+    "datum": "2026-12-07",
+    "stunde": 10,
+    "wind": 3,
+    "boe": 6,
+    "grad": 322,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T11:00",
+    "datum": "2026-12-07",
+    "stunde": 11,
+    "wind": 4,
+    "boe": 6,
+    "grad": 322,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T12:00",
+    "datum": "2026-12-07",
+    "stunde": 12,
+    "wind": 4,
+    "boe": 7,
+    "grad": 322,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T13:00",
+    "datum": "2026-12-07",
+    "stunde": 13,
+    "wind": 3,
+    "boe": 7,
+    "grad": 325,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T14:00",
+    "datum": "2026-12-07",
+    "stunde": 14,
     "wind": 2,
     "boe": 5,
     "grad": 325,
     "modell": "ch2"
    },
    {
-    "zeit": "2026-12-06T16:00",
-    "datum": "2026-12-06",
-    "stunde": 16,
-    "wind": 3,
-    "boe": 5,
-    "grad": 323,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T17:00",
-    "datum": "2026-12-06",
-    "stunde": 17,
-    "wind": 3,
-    "boe": 5,
-    "grad": 318,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T18:00",
-    "datum": "2026-12-06",
-    "stunde": 18,
-    "wind": 1,
-    "boe": 4,
-    "grad": 27,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T19:00",
-    "datum": "2026-12-06",
-    "stunde": 19,
-    "wind": 4,
-    "boe": 7,
-    "grad": 331,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T20:00",
-    "datum": "2026-12-06",
-    "stunde": 20,
-    "wind": 5,
-    "boe": 7,
-    "grad": 317,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T21:00",
-    "datum": "2026-12-06",
-    "stunde": 21,
-    "wind": 2,
-    "boe": 6,
-    "grad": 310,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T08:00",
-    "datum": "2026-12-07",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 6,
-    "grad": 340,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T09:00",
-    "datum": "2026-12-07",
-    "stunde": 9,
-    "wind": 3,
-    "boe": 4,
-    "grad": 315,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T10:00",
-    "datum": "2026-12-07",
-    "stunde": 10,
-    "wind": 4,
-    "boe": 6,
-    "grad": 311,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T11:00",
-    "datum": "2026-12-07",
-    "stunde": 11,
-    "wind": 4,
-    "boe": 8,
-    "grad": 319,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T12:00",
-    "datum": "2026-12-07",
-    "stunde": 12,
-    "wind": 3,
-    "boe": 8,
-    "grad": 323,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T13:00",
-    "datum": "2026-12-07",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 5,
-    "grad": 311,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T14:00",
-    "datum": "2026-12-07",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 5,
-    "grad": 312,
-    "modell": "ch2"
-   },
-   {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
     "wind": 2,
     "boe": 5,
-    "grad": 318,
+    "grad": 323,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 1,
-    "boe": 4,
-    "grad": 326,
+    "wind": 3,
+    "boe": 5,
+    "grad": 324,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 1,
-    "boe": 3,
-    "grad": 315,
+    "wind": 2,
+    "boe": 5,
+    "grad": 318,
     "modell": "ch2"
    },
    {
@@ -484,172 +358,46 @@
     "datum": "2026-12-07",
     "stunde": 18,
     "wind": 2,
-    "boe": 3,
-    "grad": 288,
+    "boe": 5,
+    "grad": 311,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 2,
+    "wind": 3,
     "boe": 4,
-    "grad": 285,
+    "grad": 302,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 2,
-    "boe": 4,
-    "grad": 297,
+    "wind": 3,
+    "boe": 5,
+    "grad": 318,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 3,
+    "wind": 2,
     "boe": 5,
-    "grad": 295,
+    "grad": 312,
     "modell": "ch2"
    }
   ],
   "spiez": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 3,
-    "boe": 4,
-    "grad": 252,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 3,
-    "boe": 5,
-    "grad": 255,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 5,
-    "grad": 255,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 4,
-    "grad": 288,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 1,
-    "boe": 4,
-    "grad": 304,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 4,
-    "grad": 330,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 4,
-    "grad": 333,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 0,
-    "boe": 4,
-    "grad": 360,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 2,
-    "boe": 3,
-    "grad": 204,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 4,
-    "grad": 239,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 4,
-    "grad": 228,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 3,
-    "boe": 4,
-    "grad": 258,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 266,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 3,
-    "boe": 6,
-    "grad": 245,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 250,
+    "wind": 3,
+    "boe": 5,
+    "grad": 252,
     "modell": "ch1"
    },
    {
@@ -658,16 +406,16 @@
     "stunde": 9,
     "wind": 3,
     "boe": 5,
-    "grad": 261,
+    "grad": 257,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T10:00",
     "datum": "2026-12-05",
     "stunde": 10,
-    "wind": 2,
-    "boe": 4,
-    "grad": 276,
+    "wind": 3,
+    "boe": 5,
+    "grad": 274,
     "modell": "ch1"
    },
    {
@@ -675,8 +423,8 @@
     "datum": "2026-12-05",
     "stunde": 11,
     "wind": 1,
-    "boe": 4,
-    "grad": 309,
+    "boe": 5,
+    "grad": 286,
     "modell": "ch1"
    },
    {
@@ -685,7 +433,7 @@
     "stunde": 12,
     "wind": 3,
     "boe": 6,
-    "grad": 315,
+    "grad": 312,
     "modell": "ch1"
    },
    {
@@ -693,514 +441,8 @@
     "datum": "2026-12-05",
     "stunde": 13,
     "wind": 2,
-    "boe": 5,
-    "grad": 337,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T14:00",
-    "datum": "2026-12-05",
-    "stunde": 14,
-    "wind": 1,
-    "boe": 5,
-    "grad": 352,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T15:00",
-    "datum": "2026-12-05",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 5,
-    "grad": 320,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T16:00",
-    "datum": "2026-12-05",
-    "stunde": 16,
-    "wind": 1,
-    "boe": 3,
+    "boe": 6,
     "grad": 323,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T17:00",
-    "datum": "2026-12-05",
-    "stunde": 17,
-    "wind": 1,
-    "boe": 1,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T18:00",
-    "datum": "2026-12-05",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 2,
-    "grad": 263,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T19:00",
-    "datum": "2026-12-05",
-    "stunde": 19,
-    "wind": 1,
-    "boe": 2,
-    "grad": 279,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T20:00",
-    "datum": "2026-12-05",
-    "stunde": 20,
-    "wind": 1,
-    "boe": 1,
-    "grad": 288,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T21:00",
-    "datum": "2026-12-05",
-    "stunde": 21,
-    "wind": 2,
-    "boe": 2,
-    "grad": 263,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T08:00",
-    "datum": "2026-12-06",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 6,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T09:00",
-    "datum": "2026-12-06",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 4,
-    "grad": 7,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T10:00",
-    "datum": "2026-12-06",
-    "stunde": 10,
-    "wind": 3,
-    "boe": 6,
-    "grad": 17,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T11:00",
-    "datum": "2026-12-06",
-    "stunde": 11,
-    "wind": 3,
-    "boe": 7,
-    "grad": 4,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T12:00",
-    "datum": "2026-12-06",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 6,
-    "grad": 360,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T13:00",
-    "datum": "2026-12-06",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 5,
-    "grad": 360,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T14:00",
-    "datum": "2026-12-06",
-    "stunde": 14,
-    "wind": 1,
-    "boe": 4,
-    "grad": 333,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T15:00",
-    "datum": "2026-12-06",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 4,
-    "grad": 13,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T16:00",
-    "datum": "2026-12-06",
-    "stunde": 16,
-    "wind": 1,
-    "boe": 4,
-    "grad": 321,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T17:00",
-    "datum": "2026-12-06",
-    "stunde": 17,
-    "wind": 1,
-    "boe": 3,
-    "grad": 315,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T18:00",
-    "datum": "2026-12-06",
-    "stunde": 18,
-    "wind": 0,
-    "boe": 1,
-    "grad": 90,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T19:00",
-    "datum": "2026-12-06",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 2,
-    "grad": 331,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T20:00",
-    "datum": "2026-12-06",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 4,
-    "grad": 306,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T21:00",
-    "datum": "2026-12-06",
-    "stunde": 21,
-    "wind": 1,
-    "boe": 3,
-    "grad": 45,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T08:00",
-    "datum": "2026-12-07",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 5,
-    "grad": 27,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T09:00",
-    "datum": "2026-12-07",
-    "stunde": 9,
-    "wind": 1,
-    "boe": 4,
-    "grad": 342,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T10:00",
-    "datum": "2026-12-07",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 6,
-    "grad": 355,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T11:00",
-    "datum": "2026-12-07",
-    "stunde": 11,
-    "wind": 3,
-    "boe": 7,
-    "grad": 360,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T12:00",
-    "datum": "2026-12-07",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 7,
-    "grad": 18,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T13:00",
-    "datum": "2026-12-07",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 6,
-    "grad": 35,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T14:00",
-    "datum": "2026-12-07",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 6,
-    "grad": 29,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T15:00",
-    "datum": "2026-12-07",
-    "stunde": 15,
-    "wind": 1,
-    "boe": 5,
-    "grad": 39,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T16:00",
-    "datum": "2026-12-07",
-    "stunde": 16,
-    "wind": 1,
-    "boe": 3,
-    "grad": 45,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T17:00",
-    "datum": "2026-12-07",
-    "stunde": 17,
-    "wind": 1,
-    "boe": 2,
-    "grad": 72,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T18:00",
-    "datum": "2026-12-07",
-    "stunde": 18,
-    "wind": 1,
-    "boe": 1,
-    "grad": 127,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T19:00",
-    "datum": "2026-12-07",
-    "stunde": 19,
-    "wind": 1,
-    "boe": 1,
-    "grad": 225,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T20:00",
-    "datum": "2026-12-07",
-    "stunde": 20,
-    "wind": 1,
-    "boe": 1,
-    "grad": 284,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T21:00",
-    "datum": "2026-12-07",
-    "stunde": 21,
-    "wind": 1,
-    "boe": 2,
-    "grad": 315,
-    "modell": "ch2"
-   }
-  ],
-  "neuhaus": [
-   {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 1,
-    "boe": 3,
-    "grad": 231,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 3,
-    "grad": 239,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 3,
-    "boe": 3,
-    "grad": 219,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 4,
-    "grad": 225,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 4,
-    "grad": 232,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 3,
-    "boe": 4,
-    "grad": 238,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 3,
-    "grad": 236,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 4,
-    "grad": 229,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 0,
-    "boe": 4,
-    "grad": 225,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 0,
-    "boe": 1,
-    "grad": 63,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 3,
-    "grad": 90,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 1,
-    "boe": 4,
-    "grad": 74,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 2,
-    "grad": 234,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 4,
-    "boe": 6,
-    "grad": 236,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T08:00",
-    "datum": "2026-12-05",
-    "stunde": 8,
-    "wind": 1,
-    "boe": 3,
-    "grad": 189,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T09:00",
-    "datum": "2026-12-05",
-    "stunde": 9,
-    "wind": 1,
-    "boe": 2,
-    "grad": 135,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T10:00",
-    "datum": "2026-12-05",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 4,
-    "grad": 198,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T11:00",
-    "datum": "2026-12-05",
-    "stunde": 11,
-    "wind": 1,
-    "boe": 4,
-    "grad": 180,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T12:00",
-    "datum": "2026-12-05",
-    "stunde": 12,
-    "wind": 3,
-    "boe": 6,
-    "grad": 227,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T13:00",
-    "datum": "2026-12-05",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 6,
-    "grad": 235,
     "modell": "ch1"
    },
    {
@@ -1208,586 +450,80 @@
     "datum": "2026-12-05",
     "stunde": 14,
     "wind": 2,
-    "boe": 4,
-    "grad": 240,
-    "modell": "ch2"
+    "boe": 5,
+    "grad": 315,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
     "datum": "2026-12-05",
     "stunde": 15,
     "wind": 2,
-    "boe": 4,
-    "grad": 247,
-    "modell": "ch2"
+    "boe": 5,
+    "grad": 318,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
-    "wind": 1,
-    "boe": 3,
-    "grad": 252,
-    "modell": "ch2"
+    "wind": 2,
+    "boe": 4,
+    "grad": 265,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
-    "wind": 1,
-    "boe": 1,
-    "grad": 104,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T18:00",
-    "datum": "2026-12-05",
-    "stunde": 18,
-    "wind": 0,
-    "boe": 1,
-    "grad": 360,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T19:00",
-    "datum": "2026-12-05",
-    "stunde": 19,
-    "wind": 0,
-    "boe": 1,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T20:00",
-    "datum": "2026-12-05",
-    "stunde": 20,
-    "wind": 0,
-    "boe": 1,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T21:00",
-    "datum": "2026-12-05",
-    "stunde": 21,
-    "wind": 0,
-    "boe": 1,
-    "grad": 360,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T08:00",
-    "datum": "2026-12-06",
-    "stunde": 8,
-    "wind": 0,
-    "boe": 1,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T09:00",
-    "datum": "2026-12-06",
-    "stunde": 9,
-    "wind": 0,
-    "boe": 1,
-    "grad": 297,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T10:00",
-    "datum": "2026-12-06",
-    "stunde": 10,
-    "wind": 1,
-    "boe": 2,
-    "grad": 252,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T11:00",
-    "datum": "2026-12-06",
-    "stunde": 11,
-    "wind": 1,
-    "boe": 4,
-    "grad": 236,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T12:00",
-    "datum": "2026-12-06",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 5,
-    "grad": 246,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T13:00",
-    "datum": "2026-12-06",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 4,
-    "grad": 250,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T14:00",
-    "datum": "2026-12-06",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 4,
-    "grad": 240,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T15:00",
-    "datum": "2026-12-06",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 4,
-    "grad": 243,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T16:00",
-    "datum": "2026-12-06",
-    "stunde": 16,
-    "wind": 2,
-    "boe": 4,
-    "grad": 239,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T17:00",
-    "datum": "2026-12-06",
-    "stunde": 17,
-    "wind": 3,
-    "boe": 4,
-    "grad": 240,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T18:00",
-    "datum": "2026-12-06",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 4,
-    "grad": 6,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T19:00",
-    "datum": "2026-12-06",
-    "stunde": 19,
-    "wind": 1,
-    "boe": 4,
-    "grad": 297,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T20:00",
-    "datum": "2026-12-06",
-    "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 266,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-06T21:00",
-    "datum": "2026-12-06",
-    "stunde": 21,
-    "wind": 2,
-    "boe": 5,
-    "grad": 234,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T08:00",
-    "datum": "2026-12-07",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 2,
-    "grad": 41,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T09:00",
-    "datum": "2026-12-07",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 4,
-    "grad": 17,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T10:00",
-    "datum": "2026-12-07",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 3,
-    "grad": 253,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T11:00",
-    "datum": "2026-12-07",
-    "stunde": 11,
-    "wind": 3,
-    "boe": 6,
-    "grad": 259,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T12:00",
-    "datum": "2026-12-07",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 6,
-    "grad": 246,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T13:00",
-    "datum": "2026-12-07",
-    "stunde": 13,
-    "wind": 1,
-    "boe": 4,
-    "grad": 225,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T14:00",
-    "datum": "2026-12-07",
-    "stunde": 14,
-    "wind": 1,
-    "boe": 4,
-    "grad": 239,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T15:00",
-    "datum": "2026-12-07",
-    "stunde": 15,
-    "wind": 1,
-    "boe": 3,
-    "grad": 233,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T16:00",
-    "datum": "2026-12-07",
-    "stunde": 16,
-    "wind": 0,
-    "boe": 2,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T17:00",
-    "datum": "2026-12-07",
-    "stunde": 17,
-    "wind": 0,
-    "boe": 1,
-    "grad": 63,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T18:00",
-    "datum": "2026-12-07",
-    "stunde": 18,
-    "wind": 0,
-    "boe": 1,
-    "grad": 27,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T19:00",
-    "datum": "2026-12-07",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 2,
-    "grad": 36,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T20:00",
-    "datum": "2026-12-07",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 3,
-    "grad": 22,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-07T21:00",
-    "datum": "2026-12-07",
-    "stunde": 21,
-    "wind": 2,
-    "boe": 3,
-    "grad": 13,
-    "modell": "ch2"
-   }
-  ],
-  "boenigen": [
-   {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 3,
-    "grad": 238,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 3,
-    "grad": 243,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 4,
-    "grad": 228,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 4,
-    "grad": 217,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 2,
-    "grad": 252,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 2,
-    "grad": 221,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 3,
-    "grad": 225,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
     "wind": 3,
     "boe": 4,
     "grad": 222,
     "modell": "ch1"
    },
    {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 1,
-    "boe": 3,
-    "grad": 135,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 1,
-    "boe": 2,
-    "grad": 81,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 1,
-    "boe": 3,
-    "grad": 51,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 1,
-    "boe": 1,
-    "grad": 323,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 3,
-    "grad": 241,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 4,
-    "boe": 7,
-    "grad": 229,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T08:00",
-    "datum": "2026-12-05",
-    "stunde": 8,
-    "wind": 1,
-    "boe": 2,
-    "grad": 211,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T09:00",
-    "datum": "2026-12-05",
-    "stunde": 9,
-    "wind": 1,
-    "boe": 2,
-    "grad": 211,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T10:00",
-    "datum": "2026-12-05",
-    "stunde": 10,
-    "wind": 3,
-    "boe": 5,
-    "grad": 214,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T11:00",
-    "datum": "2026-12-05",
-    "stunde": 11,
-    "wind": 1,
-    "boe": 5,
-    "grad": 198,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T12:00",
-    "datum": "2026-12-05",
-    "stunde": 12,
-    "wind": 3,
-    "boe": 5,
-    "grad": 227,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T13:00",
-    "datum": "2026-12-05",
-    "stunde": 13,
-    "wind": 4,
-    "boe": 5,
-    "grad": 221,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-05T14:00",
-    "datum": "2026-12-05",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 5,
-    "grad": 241,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T15:00",
-    "datum": "2026-12-05",
-    "stunde": 15,
-    "wind": 3,
-    "boe": 5,
-    "grad": 247,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T16:00",
-    "datum": "2026-12-05",
-    "stunde": 16,
-    "wind": 3,
-    "boe": 4,
-    "grad": 228,
-    "modell": "ch2"
-   },
-   {
-    "zeit": "2026-12-05T17:00",
-    "datum": "2026-12-05",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 4,
-    "grad": 270,
-    "modell": "ch2"
-   },
-   {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
-    "wind": 2,
-    "boe": 3,
-    "grad": 270,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 4,
+    "grad": 234,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
     "datum": "2026-12-05",
     "stunde": 19,
-    "wind": 1,
-    "boe": 3,
-    "grad": 281,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 4,
+    "grad": 236,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
     "wind": 3,
-    "boe": 3,
-    "grad": 258,
-    "modell": "ch2"
+    "boe": 4,
+    "grad": 234,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 1,
-    "boe": 3,
-    "grad": 270,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 5,
+    "grad": 235,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
-    "wind": 3,
-    "boe": 4,
-    "grad": 266,
+    "wind": 2,
+    "boe": 5,
+    "grad": 346,
     "modell": "ch2"
    },
    {
@@ -1796,7 +532,7 @@
     "stunde": 9,
     "wind": 2,
     "boe": 4,
-    "grad": 270,
+    "grad": 346,
     "modell": "ch2"
    },
    {
@@ -1804,8 +540,8 @@
     "datum": "2026-12-06",
     "stunde": 10,
     "wind": 2,
-    "boe": 4,
-    "grad": 276,
+    "boe": 5,
+    "grad": 360,
     "modell": "ch2"
    },
    {
@@ -1813,17 +549,17 @@
     "datum": "2026-12-06",
     "stunde": 11,
     "wind": 2,
-    "boe": 4,
-    "grad": 292,
+    "boe": 5,
+    "grad": 343,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T12:00",
     "datum": "2026-12-06",
     "stunde": 12,
-    "wind": 3,
-    "boe": 4,
-    "grad": 270,
+    "wind": 2,
+    "boe": 6,
+    "grad": 355,
     "modell": "ch2"
    },
    {
@@ -1832,34 +568,34 @@
     "stunde": 13,
     "wind": 2,
     "boe": 5,
-    "grad": 265,
+    "grad": 347,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 3,
+    "wind": 2,
     "boe": 4,
-    "grad": 257,
+    "grad": 360,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T15:00",
     "datum": "2026-12-06",
     "stunde": 15,
-    "wind": 3,
-    "boe": 3,
-    "grad": 274,
+    "wind": 2,
+    "boe": 4,
+    "grad": 354,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T16:00",
     "datum": "2026-12-06",
     "stunde": 16,
-    "wind": 3,
+    "wind": 1,
     "boe": 4,
-    "grad": 287,
+    "grad": 338,
     "modell": "ch2"
    },
    {
@@ -1868,16 +604,16 @@
     "stunde": 17,
     "wind": 2,
     "boe": 4,
-    "grad": 284,
+    "grad": 353,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T18:00",
     "datum": "2026-12-06",
     "stunde": 18,
-    "wind": 1,
+    "wind": 2,
     "boe": 4,
-    "grad": 326,
+    "grad": 343,
     "modell": "ch2"
    },
    {
@@ -1885,26 +621,26 @@
     "datum": "2026-12-06",
     "stunde": 19,
     "wind": 2,
-    "boe": 3,
-    "grad": 235,
+    "boe": 5,
+    "grad": 7,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T20:00",
     "datum": "2026-12-06",
     "stunde": 20,
-    "wind": 2,
+    "wind": 1,
     "boe": 4,
-    "grad": 275,
+    "grad": 39,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 2,
-    "boe": 4,
-    "grad": 288,
+    "wind": 1,
+    "boe": 3,
+    "grad": 360,
     "modell": "ch2"
    },
    {
@@ -1913,7 +649,7 @@
     "stunde": 8,
     "wind": 2,
     "boe": 5,
-    "grad": 265,
+    "grad": 17,
     "modell": "ch2"
    },
    {
@@ -1921,80 +657,80 @@
     "datum": "2026-12-07",
     "stunde": 9,
     "wind": 2,
-    "boe": 3,
-    "grad": 287,
+    "boe": 5,
+    "grad": 13,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T10:00",
     "datum": "2026-12-07",
     "stunde": 10,
-    "wind": 3,
-    "boe": 4,
-    "grad": 216,
+    "wind": 2,
+    "boe": 5,
+    "grad": 9,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T11:00",
     "datum": "2026-12-07",
     "stunde": 11,
-    "wind": 4,
-    "boe": 7,
-    "grad": 240,
+    "wind": 3,
+    "boe": 6,
+    "grad": 8,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 2,
+    "wind": 3,
     "boe": 7,
-    "grad": 236,
+    "grad": 4,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 1,
-    "boe": 4,
-    "grad": 256,
+    "wind": 3,
+    "boe": 7,
+    "grad": 18,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 1,
-    "boe": 2,
-    "grad": 270,
+    "wind": 3,
+    "boe": 7,
+    "grad": 23,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 1,
-    "boe": 3,
-    "grad": 254,
+    "wind": 2,
+    "boe": 6,
+    "grad": 31,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 1,
-    "boe": 3,
-    "grad": 239,
+    "wind": 2,
+    "boe": 5,
+    "grad": 34,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 1,
-    "boe": 2,
-    "grad": 248,
+    "wind": 2,
+    "boe": 4,
+    "grad": 23,
     "modell": "ch2"
    },
    {
@@ -2003,180 +739,54 @@
     "stunde": 18,
     "wind": 1,
     "boe": 2,
-    "grad": 259,
+    "grad": 346,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 2,
-    "boe": 3,
-    "grad": 281,
+    "wind": 1,
+    "boe": 2,
+    "grad": 297,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 2,
-    "boe": 3,
-    "grad": 299,
+    "wind": 1,
+    "boe": 2,
+    "grad": 351,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 2,
-    "boe": 3,
-    "grad": 294,
+    "wind": 1,
+    "boe": 2,
+    "grad": 338,
     "modell": "ch2"
    }
   ],
-  "ipsach": [
-   {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 1,
-    "boe": 4,
-    "grad": 56,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 1,
-    "boe": 3,
-    "grad": 56,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 1,
-    "boe": 4,
-    "grad": 63,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 5,
-    "grad": 84,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 5,
-    "grad": 77,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 3,
-    "boe": 6,
-    "grad": 73,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 2,
-    "boe": 6,
-    "grad": 80,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 5,
-    "grad": 76,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 3,
-    "boe": 5,
-    "grad": 81,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 3,
-    "boe": 6,
-    "grad": 72,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 3,
-    "boe": 6,
-    "grad": 81,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 5,
-    "grad": 105,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 4,
-    "grad": 96,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 3,
-    "boe": 4,
-    "grad": 99,
-    "modell": "ch1"
-   },
+  "neuhaus": [
    {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
-    "wind": 4,
-    "boe": 6,
-    "grad": 61,
+    "wind": 1,
+    "boe": 2,
+    "grad": 194,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T09:00",
     "datum": "2026-12-05",
     "stunde": 9,
-    "wind": 3,
-    "boe": 6,
-    "grad": 66,
+    "wind": 1,
+    "boe": 1,
+    "grad": 180,
     "modell": "ch1"
    },
    {
@@ -2185,16 +795,776 @@
     "stunde": 10,
     "wind": 2,
     "boe": 5,
-    "grad": 73,
+    "grad": 194,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
+    "wind": 2,
+    "boe": 5,
+    "grad": 210,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T12:00",
+    "datum": "2026-12-05",
+    "stunde": 12,
+    "wind": 2,
+    "boe": 5,
+    "grad": 225,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T13:00",
+    "datum": "2026-12-05",
+    "stunde": 13,
+    "wind": 3,
+    "boe": 6,
+    "grad": 231,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T14:00",
+    "datum": "2026-12-05",
+    "stunde": 14,
+    "wind": 3,
+    "boe": 6,
+    "grad": 234,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T15:00",
+    "datum": "2026-12-05",
+    "stunde": 15,
+    "wind": 3,
+    "boe": 5,
+    "grad": 236,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T16:00",
+    "datum": "2026-12-05",
+    "stunde": 16,
+    "wind": 3,
+    "boe": 4,
+    "grad": 233,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T17:00",
+    "datum": "2026-12-05",
+    "stunde": 17,
+    "wind": 2,
+    "boe": 4,
+    "grad": 232,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T18:00",
+    "datum": "2026-12-05",
+    "stunde": 18,
+    "wind": 1,
+    "boe": 3,
+    "grad": 162,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T19:00",
+    "datum": "2026-12-05",
+    "stunde": 19,
+    "wind": 1,
+    "boe": 1,
+    "grad": 146,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T20:00",
+    "datum": "2026-12-05",
+    "stunde": 20,
+    "wind": 1,
+    "boe": 2,
+    "grad": 101,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T21:00",
+    "datum": "2026-12-05",
+    "stunde": 21,
+    "wind": 0,
+    "boe": 2,
+    "grad": 135,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-06T08:00",
+    "datum": "2026-12-06",
+    "stunde": 8,
+    "wind": 1,
+    "boe": 1,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T09:00",
+    "datum": "2026-12-06",
+    "stunde": 9,
+    "wind": 0,
+    "boe": 1,
+    "grad": 135,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T10:00",
+    "datum": "2026-12-06",
+    "stunde": 10,
+    "wind": 1,
+    "boe": 2,
+    "grad": 304,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T11:00",
+    "datum": "2026-12-06",
+    "stunde": 11,
+    "wind": 1,
+    "boe": 3,
+    "grad": 248,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T12:00",
+    "datum": "2026-12-06",
+    "stunde": 12,
+    "wind": 2,
+    "boe": 5,
+    "grad": 246,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T13:00",
+    "datum": "2026-12-06",
+    "stunde": 13,
+    "wind": 2,
+    "boe": 5,
+    "grad": 246,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T14:00",
+    "datum": "2026-12-06",
+    "stunde": 14,
+    "wind": 1,
+    "boe": 4,
+    "grad": 225,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T15:00",
+    "datum": "2026-12-06",
+    "stunde": 15,
+    "wind": 1,
+    "boe": 4,
+    "grad": 243,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T16:00",
+    "datum": "2026-12-06",
+    "stunde": 16,
+    "wind": 1,
+    "boe": 3,
+    "grad": 207,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T17:00",
+    "datum": "2026-12-06",
+    "stunde": 17,
+    "wind": 1,
+    "boe": 3,
+    "grad": 252,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T18:00",
+    "datum": "2026-12-06",
+    "stunde": 18,
+    "wind": 2,
+    "boe": 3,
+    "grad": 257,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T19:00",
+    "datum": "2026-12-06",
+    "stunde": 19,
+    "wind": 2,
+    "boe": 4,
+    "grad": 259,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T20:00",
+    "datum": "2026-12-06",
+    "stunde": 20,
+    "wind": 0,
+    "boe": 4,
+    "grad": 225,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T21:00",
+    "datum": "2026-12-06",
+    "stunde": 21,
+    "wind": 0,
+    "boe": 1,
+    "grad": 297,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T08:00",
+    "datum": "2026-12-07",
+    "stunde": 8,
+    "wind": 2,
+    "boe": 3,
+    "grad": 263,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T09:00",
+    "datum": "2026-12-07",
+    "stunde": 9,
+    "wind": 1,
+    "boe": 2,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T10:00",
+    "datum": "2026-12-07",
+    "stunde": 10,
+    "wind": 1,
+    "boe": 2,
+    "grad": 252,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T11:00",
+    "datum": "2026-12-07",
+    "stunde": 11,
+    "wind": 0,
+    "boe": 2,
+    "grad": 225,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T12:00",
+    "datum": "2026-12-07",
+    "stunde": 12,
+    "wind": 1,
+    "boe": 3,
+    "grad": 243,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T13:00",
+    "datum": "2026-12-07",
+    "stunde": 13,
+    "wind": 2,
+    "boe": 5,
+    "grad": 247,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T14:00",
+    "datum": "2026-12-07",
+    "stunde": 14,
+    "wind": 1,
+    "boe": 4,
+    "grad": 252,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T15:00",
+    "datum": "2026-12-07",
+    "stunde": 15,
+    "wind": 1,
+    "boe": 3,
+    "grad": 243,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T16:00",
+    "datum": "2026-12-07",
+    "stunde": 16,
+    "wind": 1,
+    "boe": 3,
+    "grad": 259,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T17:00",
+    "datum": "2026-12-07",
+    "stunde": 17,
+    "wind": 0,
+    "boe": 2,
+    "grad": 243,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T18:00",
+    "datum": "2026-12-07",
+    "stunde": 18,
+    "wind": 0,
+    "boe": 1,
+    "grad": 360,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T19:00",
+    "datum": "2026-12-07",
+    "stunde": 19,
+    "wind": 0,
+    "boe": 0,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T20:00",
+    "datum": "2026-12-07",
+    "stunde": 20,
+    "wind": 1,
+    "boe": 1,
+    "grad": 281,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T21:00",
+    "datum": "2026-12-07",
+    "stunde": 21,
+    "wind": 1,
+    "boe": 1,
+    "grad": 270,
+    "modell": "ch2"
+   }
+  ],
+  "boenigen": [
+   {
+    "zeit": "2026-12-05T08:00",
+    "datum": "2026-12-05",
+    "stunde": 8,
+    "wind": 3,
+    "boe": 4,
+    "grad": 214,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T09:00",
+    "datum": "2026-12-05",
+    "stunde": 9,
+    "wind": 2,
+    "boe": 4,
+    "grad": 202,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T10:00",
+    "datum": "2026-12-05",
+    "stunde": 10,
+    "wind": 3,
+    "boe": 5,
+    "grad": 216,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T11:00",
+    "datum": "2026-12-05",
+    "stunde": 11,
+    "wind": 3,
+    "boe": 6,
+    "grad": 216,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T12:00",
+    "datum": "2026-12-05",
+    "stunde": 12,
+    "wind": 3,
+    "boe": 5,
+    "grad": 222,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T13:00",
+    "datum": "2026-12-05",
+    "stunde": 13,
+    "wind": 5,
+    "boe": 5,
+    "grad": 223,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T14:00",
+    "datum": "2026-12-05",
+    "stunde": 14,
+    "wind": 4,
+    "boe": 5,
+    "grad": 219,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T15:00",
+    "datum": "2026-12-05",
+    "stunde": 15,
+    "wind": 4,
+    "boe": 5,
+    "grad": 219,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T16:00",
+    "datum": "2026-12-05",
+    "stunde": 16,
+    "wind": 3,
+    "boe": 6,
+    "grad": 217,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T17:00",
+    "datum": "2026-12-05",
+    "stunde": 17,
+    "wind": 2,
+    "boe": 5,
+    "grad": 225,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T18:00",
+    "datum": "2026-12-05",
+    "stunde": 18,
+    "wind": 2,
+    "boe": 3,
+    "grad": 247,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T19:00",
+    "datum": "2026-12-05",
+    "stunde": 19,
+    "wind": 1,
+    "boe": 3,
+    "grad": 243,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T20:00",
+    "datum": "2026-12-05",
+    "stunde": 20,
+    "wind": 0,
+    "boe": 1,
+    "grad": 243,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T21:00",
+    "datum": "2026-12-05",
+    "stunde": 21,
+    "wind": 1,
+    "boe": 1,
+    "grad": 214,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-06T08:00",
+    "datum": "2026-12-06",
+    "stunde": 8,
+    "wind": 3,
+    "boe": 5,
+    "grad": 274,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T09:00",
+    "datum": "2026-12-06",
+    "stunde": 9,
+    "wind": 3,
+    "boe": 5,
+    "grad": 281,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T10:00",
+    "datum": "2026-12-06",
+    "stunde": 10,
+    "wind": 3,
+    "boe": 4,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T11:00",
+    "datum": "2026-12-06",
+    "stunde": 11,
+    "wind": 2,
+    "boe": 5,
+    "grad": 253,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T12:00",
+    "datum": "2026-12-06",
+    "stunde": 12,
+    "wind": 3,
+    "boe": 5,
+    "grad": 279,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T13:00",
+    "datum": "2026-12-06",
+    "stunde": 13,
+    "wind": 2,
+    "boe": 5,
+    "grad": 284,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T14:00",
+    "datum": "2026-12-06",
+    "stunde": 14,
+    "wind": 2,
+    "boe": 5,
+    "grad": 275,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T15:00",
+    "datum": "2026-12-06",
+    "stunde": 15,
+    "wind": 2,
+    "boe": 5,
+    "grad": 288,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T16:00",
+    "datum": "2026-12-06",
+    "stunde": 16,
+    "wind": 2,
+    "boe": 4,
+    "grad": 292,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T17:00",
+    "datum": "2026-12-06",
+    "stunde": 17,
+    "wind": 3,
+    "boe": 5,
+    "grad": 267,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T18:00",
+    "datum": "2026-12-06",
+    "stunde": 18,
+    "wind": 4,
+    "boe": 5,
+    "grad": 278,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T19:00",
+    "datum": "2026-12-06",
+    "stunde": 19,
+    "wind": 3,
+    "boe": 6,
+    "grad": 277,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T20:00",
+    "datum": "2026-12-06",
+    "stunde": 20,
+    "wind": 2,
+    "boe": 5,
+    "grad": 292,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-06T21:00",
+    "datum": "2026-12-06",
+    "stunde": 21,
+    "wind": 2,
+    "boe": 3,
+    "grad": 311,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T08:00",
+    "datum": "2026-12-07",
+    "stunde": 8,
     "wind": 4,
     "boe": 6,
-    "grad": 62,
+    "grad": 276,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T09:00",
+    "datum": "2026-12-07",
+    "stunde": 9,
+    "wind": 3,
+    "boe": 5,
+    "grad": 281,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T10:00",
+    "datum": "2026-12-07",
+    "stunde": 10,
+    "wind": 3,
+    "boe": 6,
+    "grad": 252,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T11:00",
+    "datum": "2026-12-07",
+    "stunde": 11,
+    "wind": 2,
+    "boe": 5,
+    "grad": 240,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T12:00",
+    "datum": "2026-12-07",
+    "stunde": 12,
+    "wind": 1,
+    "boe": 5,
+    "grad": 236,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T13:00",
+    "datum": "2026-12-07",
+    "stunde": 13,
+    "wind": 2,
+    "boe": 5,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T14:00",
+    "datum": "2026-12-07",
+    "stunde": 14,
+    "wind": 2,
+    "boe": 4,
+    "grad": 264,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T15:00",
+    "datum": "2026-12-07",
+    "stunde": 15,
+    "wind": 2,
+    "boe": 4,
+    "grad": 270,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T16:00",
+    "datum": "2026-12-07",
+    "stunde": 16,
+    "wind": 2,
+    "boe": 3,
+    "grad": 252,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T17:00",
+    "datum": "2026-12-07",
+    "stunde": 17,
+    "wind": 3,
+    "boe": 4,
+    "grad": 261,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T18:00",
+    "datum": "2026-12-07",
+    "stunde": 18,
+    "wind": 3,
+    "boe": 5,
+    "grad": 278,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T19:00",
+    "datum": "2026-12-07",
+    "stunde": 19,
+    "wind": 3,
+    "boe": 5,
+    "grad": 300,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T20:00",
+    "datum": "2026-12-07",
+    "stunde": 20,
+    "wind": 3,
+    "boe": 5,
+    "grad": 283,
+    "modell": "ch2"
+   },
+   {
+    "zeit": "2026-12-07T21:00",
+    "datum": "2026-12-07",
+    "stunde": 21,
+    "wind": 4,
+    "boe": 5,
+    "grad": 289,
+    "modell": "ch2"
+   }
+  ],
+  "ipsach": [
+   {
+    "zeit": "2026-12-05T08:00",
+    "datum": "2026-12-05",
+    "stunde": 8,
+    "wind": 1,
+    "boe": 3,
+    "grad": 76,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T09:00",
+    "datum": "2026-12-05",
+    "stunde": 9,
+    "wind": 3,
+    "boe": 4,
+    "grad": 34,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T10:00",
+    "datum": "2026-12-05",
+    "stunde": 10,
+    "wind": 2,
+    "boe": 4,
+    "grad": 59,
+    "modell": "ch1"
+   },
+   {
+    "zeit": "2026-12-05T11:00",
+    "datum": "2026-12-05",
+    "stunde": 11,
+    "wind": 3,
+    "boe": 5,
+    "grad": 51,
     "modell": "ch1"
    },
    {
@@ -2203,53 +1573,53 @@
     "stunde": 12,
     "wind": 4,
     "boe": 6,
-    "grad": 75,
+    "grad": 60,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T13:00",
     "datum": "2026-12-05",
     "stunde": 13,
-    "wind": 4,
-    "boe": 6,
-    "grad": 71,
+    "wind": 3,
+    "boe": 7,
+    "grad": 70,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T14:00",
     "datum": "2026-12-05",
     "stunde": 14,
-    "wind": 2,
-    "boe": 5,
-    "grad": 70,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 72,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
     "datum": "2026-12-05",
     "stunde": 15,
-    "wind": 2,
-    "boe": 5,
-    "grad": 66,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 73,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
-    "wind": 3,
-    "boe": 6,
-    "grad": 56,
-    "modell": "ch2"
+    "wind": 4,
+    "boe": 7,
+    "grad": 63,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
     "wind": 4,
-    "boe": 6,
-    "grad": 54,
-    "modell": "ch2"
+    "boe": 8,
+    "grad": 61,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
@@ -2257,43 +1627,43 @@
     "stunde": 18,
     "wind": 4,
     "boe": 7,
-    "grad": 43,
-    "modell": "ch2"
+    "grad": 63,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
     "datum": "2026-12-05",
     "stunde": 19,
-    "wind": 4,
-    "boe": 7,
-    "grad": 43,
-    "modell": "ch2"
+    "wind": 5,
+    "boe": 8,
+    "grad": 70,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
-    "wind": 4,
-    "boe": 7,
-    "grad": 41,
-    "modell": "ch2"
+    "wind": 5,
+    "boe": 9,
+    "grad": 83,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 3,
-    "boe": 6,
-    "grad": 47,
-    "modell": "ch2"
+    "wind": 5,
+    "boe": 10,
+    "grad": 81,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
     "wind": 4,
-    "boe": 6,
-    "grad": 54,
+    "boe": 7,
+    "grad": 47,
     "modell": "ch2"
    },
    {
@@ -2302,7 +1672,7 @@
     "stunde": 9,
     "wind": 4,
     "boe": 7,
-    "grad": 51,
+    "grad": 47,
     "modell": "ch2"
    },
    {
@@ -2319,8 +1689,8 @@
     "datum": "2026-12-06",
     "stunde": 11,
     "wind": 4,
-    "boe": 8,
-    "grad": 58,
+    "boe": 7,
+    "grad": 57,
     "modell": "ch2"
    },
    {
@@ -2328,26 +1698,26 @@
     "datum": "2026-12-06",
     "stunde": 12,
     "wind": 4,
-    "boe": 8,
-    "grad": 61,
+    "boe": 7,
+    "grad": 57,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T13:00",
     "datum": "2026-12-06",
     "stunde": 13,
-    "wind": 3,
-    "boe": 7,
-    "grad": 66,
+    "wind": 4,
+    "boe": 8,
+    "grad": 55,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 3,
-    "boe": 6,
-    "grad": 72,
+    "wind": 4,
+    "boe": 8,
+    "grad": 57,
     "modell": "ch2"
    },
    {
@@ -2355,8 +1725,8 @@
     "datum": "2026-12-06",
     "stunde": 15,
     "wind": 3,
-    "boe": 6,
-    "grad": 73,
+    "boe": 7,
+    "grad": 57,
     "modell": "ch2"
    },
    {
@@ -2364,26 +1734,26 @@
     "datum": "2026-12-06",
     "stunde": 16,
     "wind": 3,
-    "boe": 5,
-    "grad": 60,
+    "boe": 6,
+    "grad": 55,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T17:00",
     "datum": "2026-12-06",
     "stunde": 17,
-    "wind": 2,
+    "wind": 3,
     "boe": 5,
-    "grad": 45,
+    "grad": 60,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T18:00",
     "datum": "2026-12-06",
     "stunde": 18,
-    "wind": 3,
-    "boe": 4,
-    "grad": 36,
+    "wind": 4,
+    "boe": 6,
+    "grad": 47,
     "modell": "ch2"
    },
    {
@@ -2391,8 +1761,8 @@
     "datum": "2026-12-06",
     "stunde": 19,
     "wind": 3,
-    "boe": 5,
-    "grad": 40,
+    "boe": 6,
+    "grad": 28,
     "modell": "ch2"
    },
    {
@@ -2401,288 +1771,162 @@
     "stunde": 20,
     "wind": 4,
     "boe": 6,
-    "grad": 45,
+    "grad": 29,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 3,
+    "wind": 4,
     "boe": 6,
-    "grad": 43,
+    "grad": 34,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T08:00",
     "datum": "2026-12-07",
     "stunde": 8,
-    "wind": 6,
-    "boe": 11,
-    "grad": 25,
+    "wind": 5,
+    "boe": 8,
+    "grad": 40,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T09:00",
     "datum": "2026-12-07",
     "stunde": 9,
-    "wind": 7,
-    "boe": 12,
-    "grad": 26,
+    "wind": 5,
+    "boe": 9,
+    "grad": 47,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T10:00",
     "datum": "2026-12-07",
     "stunde": 10,
-    "wind": 7,
-    "boe": 12,
-    "grad": 37,
+    "wind": 4,
+    "boe": 8,
+    "grad": 67,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T11:00",
     "datum": "2026-12-07",
     "stunde": 11,
-    "wind": 6,
-    "boe": 12,
-    "grad": 47,
+    "wind": 5,
+    "boe": 8,
+    "grad": 68,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 6,
-    "boe": 11,
-    "grad": 57,
+    "wind": 5,
+    "boe": 9,
+    "grad": 67,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 6,
-    "boe": 11,
-    "grad": 54,
+    "wind": 4,
+    "boe": 9,
+    "grad": 63,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 6,
-    "boe": 11,
-    "grad": 54,
+    "wind": 4,
+    "boe": 8,
+    "grad": 72,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 6,
-    "boe": 11,
-    "grad": 50,
+    "wind": 4,
+    "boe": 7,
+    "grad": 63,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 5,
-    "boe": 11,
-    "grad": 40,
+    "wind": 3,
+    "boe": 6,
+    "grad": 62,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 4,
-    "boe": 9,
-    "grad": 38,
+    "wind": 3,
+    "boe": 6,
+    "grad": 48,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T18:00",
     "datum": "2026-12-07",
     "stunde": 18,
-    "wind": 5,
-    "boe": 8,
-    "grad": 31,
+    "wind": 2,
+    "boe": 4,
+    "grad": 70,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 5,
-    "boe": 9,
-    "grad": 29,
+    "wind": 2,
+    "boe": 4,
+    "grad": 66,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 4,
-    "boe": 9,
-    "grad": 34,
+    "wind": 2,
+    "boe": 4,
+    "grad": 72,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 3,
-    "boe": 7,
-    "grad": 72,
+    "wind": 1,
+    "boe": 3,
+    "grad": 108,
     "modell": "ch2"
    }
   ],
   "erlach": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 159,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 3,
-    "grad": 146,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 2,
-    "boe": 4,
-    "grad": 96,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 3,
-    "boe": 5,
-    "grad": 73,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 2,
-    "boe": 5,
-    "grad": 63,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 3,
-    "boe": 5,
-    "grad": 74,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 6,
-    "grad": 67,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 3,
-    "boe": 6,
-    "grad": 67,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 3,
-    "boe": 5,
-    "grad": 65,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 4,
-    "boe": 6,
-    "grad": 81,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 4,
-    "boe": 6,
-    "grad": 93,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 6,
-    "grad": 104,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 2,
-    "boe": 4,
-    "grad": 117,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 2,
-    "boe": 3,
-    "grad": 114,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
-    "wind": 4,
-    "boe": 6,
-    "grad": 74,
+    "wind": 2,
+    "boe": 4,
+    "grad": 119,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T09:00",
     "datum": "2026-12-05",
     "stunde": 9,
-    "wind": 5,
-    "boe": 7,
-    "grad": 69,
+    "wind": 3,
+    "boe": 4,
+    "grad": 83,
     "modell": "ch1"
    },
    {
@@ -2690,17 +1934,17 @@
     "datum": "2026-12-05",
     "stunde": 10,
     "wind": 4,
-    "boe": 6,
-    "grad": 71,
+    "boe": 5,
+    "grad": 72,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
-    "wind": 4,
-    "boe": 6,
-    "grad": 71,
+    "wind": 2,
+    "boe": 5,
+    "grad": 75,
     "modell": "ch1"
    },
    {
@@ -2716,9 +1960,9 @@
     "zeit": "2026-12-05T13:00",
     "datum": "2026-12-05",
     "stunde": 13,
-    "wind": 5,
+    "wind": 4,
     "boe": 7,
-    "grad": 66,
+    "grad": 63,
     "modell": "ch1"
    },
    {
@@ -2726,72 +1970,72 @@
     "datum": "2026-12-05",
     "stunde": 14,
     "wind": 4,
-    "boe": 6,
-    "grad": 74,
-    "modell": "ch2"
+    "boe": 7,
+    "grad": 63,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
     "datum": "2026-12-05",
     "stunde": 15,
     "wind": 4,
-    "boe": 6,
-    "grad": 73,
-    "modell": "ch2"
+    "boe": 7,
+    "grad": 65,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
-    "wind": 4,
-    "boe": 7,
-    "grad": 77,
-    "modell": "ch2"
+    "wind": 5,
+    "boe": 8,
+    "grad": 65,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
-    "wind": 4,
-    "boe": 7,
-    "grad": 80,
-    "modell": "ch2"
+    "wind": 6,
+    "boe": 9,
+    "grad": 70,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
-    "wind": 5,
-    "boe": 8,
-    "grad": 72,
-    "modell": "ch2"
+    "wind": 6,
+    "boe": 11,
+    "grad": 65,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
     "datum": "2026-12-05",
     "stunde": 19,
-    "wind": 5,
-    "boe": 8,
-    "grad": 69,
-    "modell": "ch2"
+    "wind": 7,
+    "boe": 12,
+    "grad": 63,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
-    "wind": 5,
-    "boe": 8,
-    "grad": 75,
-    "modell": "ch2"
+    "wind": 7,
+    "boe": 12,
+    "grad": 72,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 5,
-    "boe": 8,
-    "grad": 81,
-    "modell": "ch2"
+    "wind": 7,
+    "boe": 11,
+    "grad": 80,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
@@ -2799,7 +2043,7 @@
     "stunde": 8,
     "wind": 5,
     "boe": 8,
-    "grad": 78,
+    "grad": 77,
     "modell": "ch2"
    },
    {
@@ -2808,7 +2052,7 @@
     "stunde": 9,
     "wind": 5,
     "boe": 8,
-    "grad": 77,
+    "grad": 74,
     "modell": "ch2"
    },
    {
@@ -2816,7 +2060,7 @@
     "datum": "2026-12-06",
     "stunde": 10,
     "wind": 5,
-    "boe": 9,
+    "boe": 8,
     "grad": 77,
     "modell": "ch2"
    },
@@ -2825,8 +2069,8 @@
     "datum": "2026-12-06",
     "stunde": 11,
     "wind": 5,
-    "boe": 9,
-    "grad": 77,
+    "boe": 8,
+    "grad": 74,
     "modell": "ch2"
    },
    {
@@ -2835,7 +2079,7 @@
     "stunde": 12,
     "wind": 5,
     "boe": 9,
-    "grad": 75,
+    "grad": 72,
     "modell": "ch2"
    },
    {
@@ -2844,25 +2088,25 @@
     "stunde": 13,
     "wind": 5,
     "boe": 9,
-    "grad": 78,
+    "grad": 70,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 4,
-    "boe": 8,
-    "grad": 80,
+    "wind": 5,
+    "boe": 9,
+    "grad": 72,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T15:00",
     "datum": "2026-12-06",
     "stunde": 15,
-    "wind": 4,
-    "boe": 7,
-    "grad": 81,
+    "wind": 5,
+    "boe": 8,
+    "grad": 75,
     "modell": "ch2"
    },
    {
@@ -2870,7 +2114,7 @@
     "datum": "2026-12-06",
     "stunde": 16,
     "wind": 4,
-    "boe": 6,
+    "boe": 7,
     "grad": 81,
     "modell": "ch2"
    },
@@ -2878,334 +2122,208 @@
     "zeit": "2026-12-06T17:00",
     "datum": "2026-12-06",
     "stunde": 17,
-    "wind": 3,
+    "wind": 4,
     "boe": 6,
-    "grad": 86,
+    "grad": 84,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T18:00",
     "datum": "2026-12-06",
     "stunde": 18,
-    "wind": 3,
-    "boe": 5,
-    "grad": 83,
+    "wind": 4,
+    "boe": 6,
+    "grad": 79,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T19:00",
     "datum": "2026-12-06",
     "stunde": 19,
-    "wind": 3,
-    "boe": 5,
-    "grad": 83,
+    "wind": 4,
+    "boe": 7,
+    "grad": 65,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T20:00",
     "datum": "2026-12-06",
     "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 97,
+    "wind": 4,
+    "boe": 6,
+    "grad": 60,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 3,
-    "boe": 5,
-    "grad": 97,
+    "wind": 4,
+    "boe": 7,
+    "grad": 70,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T08:00",
     "datum": "2026-12-07",
     "stunde": 8,
-    "wind": 7,
-    "boe": 11,
-    "grad": 92,
+    "wind": 6,
+    "boe": 9,
+    "grad": 75,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T09:00",
     "datum": "2026-12-07",
     "stunde": 9,
-    "wind": 8,
-    "boe": 12,
-    "grad": 94,
+    "wind": 6,
+    "boe": 10,
+    "grad": 73,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T10:00",
     "datum": "2026-12-07",
     "stunde": 10,
-    "wind": 9,
-    "boe": 14,
-    "grad": 92,
+    "wind": 6,
+    "boe": 10,
+    "grad": 80,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T11:00",
     "datum": "2026-12-07",
     "stunde": 11,
-    "wind": 9,
-    "boe": 15,
-    "grad": 85,
+    "wind": 6,
+    "boe": 9,
+    "grad": 82,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 9,
-    "boe": 15,
-    "grad": 76,
+    "wind": 6,
+    "boe": 10,
+    "grad": 79,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 8,
-    "boe": 14,
-    "grad": 71,
+    "wind": 6,
+    "boe": 10,
+    "grad": 76,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 9,
-    "boe": 14,
-    "grad": 70,
+    "wind": 5,
+    "boe": 9,
+    "grad": 81,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 9,
-    "boe": 14,
-    "grad": 70,
+    "wind": 4,
+    "boe": 8,
+    "grad": 84,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 8,
-    "boe": 14,
-    "grad": 71,
+    "wind": 4,
+    "boe": 7,
+    "grad": 99,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 8,
-    "boe": 12,
-    "grad": 73,
+    "wind": 3,
+    "boe": 6,
+    "grad": 106,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T18:00",
     "datum": "2026-12-07",
     "stunde": 18,
-    "wind": 7,
-    "boe": 12,
-    "grad": 82,
+    "wind": 3,
+    "boe": 5,
+    "grad": 114,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 6,
-    "boe": 11,
-    "grad": 88,
+    "wind": 3,
+    "boe": 5,
+    "grad": 115,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 5,
-    "boe": 10,
-    "grad": 94,
+    "wind": 3,
+    "boe": 5,
+    "grad": 120,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 5,
-    "boe": 8,
-    "grad": 104,
+    "wind": 2,
+    "boe": 4,
+    "grad": 139,
     "modell": "ch2"
    }
   ],
   "estavayer": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 4,
-    "boe": 6,
-    "grad": 137,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 5,
-    "boe": 7,
-    "grad": 133,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 5,
-    "boe": 8,
-    "grad": 123,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 4,
-    "boe": 8,
-    "grad": 119,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 3,
-    "boe": 6,
-    "grad": 79,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 3,
-    "boe": 5,
-    "grad": 75,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 5,
-    "grad": 40,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 3,
-    "boe": 5,
-    "grad": 30,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 3,
-    "boe": 5,
-    "grad": 54,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 4,
-    "grad": 79,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 4,
-    "boe": 5,
-    "grad": 142,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 4,
-    "boe": 5,
-    "grad": 150,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 4,
-    "boe": 5,
-    "grad": 143,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 4,
-    "boe": 5,
-    "grad": 148,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
     "wind": 4,
-    "boe": 7,
-    "grad": 115,
+    "boe": 6,
+    "grad": 124,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T09:00",
     "datum": "2026-12-05",
     "stunde": 9,
-    "wind": 4,
-    "boe": 7,
-    "grad": 128,
+    "wind": 5,
+    "boe": 8,
+    "grad": 115,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T10:00",
     "datum": "2026-12-05",
     "stunde": 10,
-    "wind": 4,
-    "boe": 7,
-    "grad": 106,
+    "wind": 5,
+    "boe": 8,
+    "grad": 97,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
-    "wind": 3,
-    "boe": 6,
+    "wind": 5,
+    "boe": 9,
     "grad": 102,
     "modell": "ch1"
    },
@@ -3213,18 +2331,18 @@
     "zeit": "2026-12-05T12:00",
     "datum": "2026-12-05",
     "stunde": 12,
-    "wind": 4,
-    "boe": 6,
-    "grad": 65,
+    "wind": 5,
+    "boe": 8,
+    "grad": 88,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T13:00",
     "datum": "2026-12-05",
     "stunde": 13,
-    "wind": 3,
-    "boe": 7,
-    "grad": 54,
+    "wind": 5,
+    "boe": 8,
+    "grad": 72,
     "modell": "ch1"
    },
    {
@@ -3232,9 +2350,9 @@
     "datum": "2026-12-05",
     "stunde": 14,
     "wind": 4,
-    "boe": 6,
-    "grad": 75,
-    "modell": "ch2"
+    "boe": 8,
+    "grad": 68,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
@@ -3242,8 +2360,8 @@
     "stunde": 15,
     "wind": 4,
     "boe": 7,
-    "grad": 71,
-    "modell": "ch2"
+    "grad": 61,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
@@ -3251,8 +2369,8 @@
     "stunde": 16,
     "wind": 4,
     "boe": 7,
-    "grad": 72,
-    "modell": "ch2"
+    "grad": 62,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
@@ -3260,52 +2378,52 @@
     "stunde": 17,
     "wind": 4,
     "boe": 7,
-    "grad": 79,
-    "modell": "ch2"
+    "grad": 77,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
     "wind": 4,
-    "boe": 7,
-    "grad": 80,
-    "modell": "ch2"
+    "boe": 6,
+    "grad": 93,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
     "datum": "2026-12-05",
     "stunde": 19,
     "wind": 4,
-    "boe": 7,
-    "grad": 80,
-    "modell": "ch2"
+    "boe": 6,
+    "grad": 95,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
-    "wind": 5,
+    "wind": 4,
     "boe": 7,
-    "grad": 80,
-    "modell": "ch2"
+    "grad": 117,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
     "wind": 4,
-    "boe": 7,
-    "grad": 80,
-    "modell": "ch2"
+    "boe": 6,
+    "grad": 129,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
     "wind": 5,
-    "boe": 7,
-    "grad": 66,
+    "boe": 8,
+    "grad": 65,
     "modell": "ch2"
    },
    {
@@ -3313,8 +2431,8 @@
     "datum": "2026-12-06",
     "stunde": 9,
     "wind": 5,
-    "boe": 8,
-    "grad": 61,
+    "boe": 9,
+    "grad": 62,
     "modell": "ch2"
    },
    {
@@ -3322,8 +2440,8 @@
     "datum": "2026-12-06",
     "stunde": 10,
     "wind": 5,
-    "boe": 8,
-    "grad": 59,
+    "boe": 9,
+    "grad": 62,
     "modell": "ch2"
    },
    {
@@ -3332,7 +2450,7 @@
     "stunde": 11,
     "wind": 5,
     "boe": 9,
-    "grad": 57,
+    "grad": 63,
     "modell": "ch2"
    },
    {
@@ -3341,7 +2459,7 @@
     "stunde": 12,
     "wind": 5,
     "boe": 9,
-    "grad": 59,
+    "grad": 66,
     "modell": "ch2"
    },
    {
@@ -3349,17 +2467,17 @@
     "datum": "2026-12-06",
     "stunde": 13,
     "wind": 5,
-    "boe": 8,
-    "grad": 58,
+    "boe": 9,
+    "grad": 62,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 5,
-    "boe": 8,
-    "grad": 57,
+    "wind": 6,
+    "boe": 9,
+    "grad": 58,
     "modell": "ch2"
    },
    {
@@ -3367,7 +2485,7 @@
     "datum": "2026-12-06",
     "stunde": 15,
     "wind": 5,
-    "boe": 7,
+    "boe": 9,
     "grad": 62,
     "modell": "ch2"
    },
@@ -3376,8 +2494,8 @@
     "datum": "2026-12-06",
     "stunde": 16,
     "wind": 4,
-    "boe": 7,
-    "grad": 66,
+    "boe": 8,
+    "grad": 63,
     "modell": "ch2"
    },
    {
@@ -3386,7 +2504,7 @@
     "stunde": 17,
     "wind": 4,
     "boe": 7,
-    "grad": 65,
+    "grad": 69,
     "modell": "ch2"
    },
    {
@@ -3395,15 +2513,15 @@
     "stunde": 18,
     "wind": 4,
     "boe": 7,
-    "grad": 59,
+    "grad": 75,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T19:00",
     "datum": "2026-12-06",
     "stunde": 19,
-    "wind": 4,
-    "boe": 7,
+    "wind": 5,
+    "boe": 8,
     "grad": 67,
     "modell": "ch2"
    },
@@ -3411,45 +2529,45 @@
     "zeit": "2026-12-06T20:00",
     "datum": "2026-12-06",
     "stunde": 20,
-    "wind": 4,
-    "boe": 7,
-    "grad": 90,
+    "wind": 5,
+    "boe": 8,
+    "grad": 59,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 4,
-    "boe": 6,
-    "grad": 84,
+    "wind": 5,
+    "boe": 8,
+    "grad": 56,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T08:00",
     "datum": "2026-12-07",
     "stunde": 8,
-    "wind": 4,
-    "boe": 7,
-    "grad": 101,
+    "wind": 6,
+    "boe": 9,
+    "grad": 61,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T09:00",
     "datum": "2026-12-07",
     "stunde": 9,
-    "wind": 4,
-    "boe": 6,
-    "grad": 108,
+    "wind": 6,
+    "boe": 10,
+    "grad": 56,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T10:00",
     "datum": "2026-12-07",
     "stunde": 10,
-    "wind": 5,
-    "boe": 8,
-    "grad": 108,
+    "wind": 6,
+    "boe": 10,
+    "grad": 57,
     "modell": "ch2"
    },
    {
@@ -3457,80 +2575,80 @@
     "datum": "2026-12-07",
     "stunde": 11,
     "wind": 5,
-    "boe": 8,
-    "grad": 79,
+    "boe": 9,
+    "grad": 63,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 7,
-    "boe": 10,
-    "grad": 53,
+    "wind": 6,
+    "boe": 9,
+    "grad": 61,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 7,
-    "boe": 11,
-    "grad": 44,
+    "wind": 5,
+    "boe": 9,
+    "grad": 57,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 8,
-    "boe": 13,
-    "grad": 43,
+    "wind": 5,
+    "boe": 9,
+    "grad": 61,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 9,
-    "boe": 13,
-    "grad": 46,
+    "wind": 5,
+    "boe": 8,
+    "grad": 72,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 8,
-    "boe": 13,
-    "grad": 48,
+    "wind": 4,
+    "boe": 7,
+    "grad": 80,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 6,
-    "boe": 11,
-    "grad": 55,
+    "wind": 3,
+    "boe": 7,
+    "grad": 103,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T18:00",
     "datum": "2026-12-07",
     "stunde": 18,
-    "wind": 6,
-    "boe": 10,
-    "grad": 70,
+    "wind": 3,
+    "boe": 5,
+    "grad": 118,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 5,
-    "boe": 8,
-    "grad": 86,
+    "wind": 4,
+    "boe": 5,
+    "grad": 135,
     "modell": "ch2"
    },
    {
@@ -3538,163 +2656,37 @@
     "datum": "2026-12-07",
     "stunde": 20,
     "wind": 4,
-    "boe": 8,
-    "grad": 108,
+    "boe": 6,
+    "grad": 139,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 4,
-    "boe": 7,
-    "grad": 128,
+    "wind": 3,
+    "boe": 5,
+    "grad": 140,
     "modell": "ch2"
    }
   ],
   "yvonand": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 119,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 3,
-    "boe": 4,
-    "grad": 108,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 3,
-    "boe": 6,
-    "grad": 77,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 4,
-    "boe": 7,
-    "grad": 56,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 4,
-    "boe": 7,
-    "grad": 49,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 4,
-    "boe": 7,
-    "grad": 37,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 5,
-    "boe": 9,
-    "grad": 36,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 5,
-    "boe": 9,
-    "grad": 38,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 4,
-    "boe": 7,
-    "grad": 41,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 6,
-    "grad": 85,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 3,
-    "boe": 5,
-    "grad": 158,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 3,
-    "boe": 5,
-    "grad": 173,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 3,
-    "boe": 5,
-    "grad": 173,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 3,
-    "boe": 5,
-    "grad": 173,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
     "wind": 3,
     "boe": 5,
-    "grad": 115,
+    "grad": 138,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T09:00",
     "datum": "2026-12-05",
     "stunde": 9,
-    "wind": 3,
-    "boe": 5,
-    "grad": 132,
+    "wind": 4,
+    "boe": 7,
+    "grad": 77,
     "modell": "ch1"
    },
    {
@@ -3702,17 +2694,17 @@
     "datum": "2026-12-05",
     "stunde": 10,
     "wind": 4,
-    "boe": 6,
-    "grad": 62,
+    "boe": 7,
+    "grad": 56,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
-    "wind": 3,
+    "wind": 4,
     "boe": 8,
-    "grad": 45,
+    "grad": 66,
     "modell": "ch1"
    },
    {
@@ -3720,8 +2712,8 @@
     "datum": "2026-12-05",
     "stunde": 12,
     "wind": 4,
-    "boe": 6,
-    "grad": 28,
+    "boe": 8,
+    "grad": 45,
     "modell": "ch1"
    },
    {
@@ -3729,18 +2721,18 @@
     "datum": "2026-12-05",
     "stunde": 13,
     "wind": 6,
-    "boe": 8,
-    "grad": 48,
+    "boe": 9,
+    "grad": 53,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T14:00",
     "datum": "2026-12-05",
     "stunde": 14,
-    "wind": 5,
-    "boe": 10,
-    "grad": 54,
-    "modell": "ch2"
+    "wind": 4,
+    "boe": 9,
+    "grad": 51,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
@@ -3748,35 +2740,35 @@
     "stunde": 15,
     "wind": 5,
     "boe": 9,
-    "grad": 55,
-    "modell": "ch2"
+    "grad": 45,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
-    "wind": 6,
-    "boe": 10,
-    "grad": 56,
-    "modell": "ch2"
+    "wind": 5,
+    "boe": 9,
+    "grad": 53,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
-    "wind": 5,
-    "boe": 9,
-    "grad": 63,
-    "modell": "ch2"
+    "wind": 4,
+    "boe": 8,
+    "grad": 81,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
     "wind": 5,
-    "boe": 8,
-    "grad": 73,
-    "modell": "ch2"
+    "boe": 7,
+    "grad": 95,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
@@ -3784,34 +2776,34 @@
     "stunde": 19,
     "wind": 5,
     "boe": 8,
-    "grad": 69,
-    "modell": "ch2"
+    "grad": 94,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
     "wind": 5,
-    "boe": 9,
-    "grad": 69,
-    "modell": "ch2"
+    "boe": 8,
+    "grad": 99,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 5,
-    "boe": 9,
-    "grad": 72,
-    "modell": "ch2"
+    "wind": 4,
+    "boe": 7,
+    "grad": 103,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
-    "wind": 5,
-    "boe": 9,
-    "grad": 62,
+    "wind": 6,
+    "boe": 10,
+    "grad": 58,
     "modell": "ch2"
    },
    {
@@ -3820,7 +2812,7 @@
     "stunde": 9,
     "wind": 6,
     "boe": 10,
-    "grad": 57,
+    "grad": 58,
     "modell": "ch2"
    },
    {
@@ -3829,7 +2821,7 @@
     "stunde": 10,
     "wind": 6,
     "boe": 10,
-    "grad": 55,
+    "grad": 57,
     "modell": "ch2"
    },
    {
@@ -3838,7 +2830,7 @@
     "stunde": 11,
     "wind": 6,
     "boe": 11,
-    "grad": 52,
+    "grad": 55,
     "modell": "ch2"
    },
    {
@@ -3847,25 +2839,25 @@
     "stunde": 12,
     "wind": 6,
     "boe": 11,
-    "grad": 52,
+    "grad": 55,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T13:00",
     "datum": "2026-12-06",
     "stunde": 13,
-    "wind": 6,
+    "wind": 7,
     "boe": 11,
-    "grad": 51,
+    "grad": 52,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T14:00",
     "datum": "2026-12-06",
     "stunde": 14,
-    "wind": 6,
-    "boe": 11,
-    "grad": 50,
+    "wind": 7,
+    "boe": 12,
+    "grad": 51,
     "modell": "ch2"
    },
    {
@@ -3873,7 +2865,7 @@
     "datum": "2026-12-06",
     "stunde": 15,
     "wind": 6,
-    "boe": 10,
+    "boe": 12,
     "grad": 50,
     "modell": "ch2"
    },
@@ -3882,17 +2874,17 @@
     "datum": "2026-12-06",
     "stunde": 16,
     "wind": 5,
-    "boe": 10,
-    "grad": 54,
+    "boe": 11,
+    "grad": 52,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T17:00",
     "datum": "2026-12-06",
     "stunde": 17,
-    "wind": 5,
+    "wind": 4,
     "boe": 9,
-    "grad": 61,
+    "grad": 58,
     "modell": "ch2"
    },
    {
@@ -3901,7 +2893,7 @@
     "stunde": 18,
     "wind": 5,
     "boe": 8,
-    "grad": 62,
+    "grad": 61,
     "modell": "ch2"
    },
    {
@@ -3910,7 +2902,7 @@
     "stunde": 19,
     "wind": 5,
     "boe": 8,
-    "grad": 64,
+    "grad": 65,
     "modell": "ch2"
    },
    {
@@ -3918,17 +2910,17 @@
     "datum": "2026-12-06",
     "stunde": 20,
     "wind": 6,
-    "boe": 9,
-    "grad": 68,
+    "boe": 10,
+    "grad": 56,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 5,
-    "boe": 9,
-    "grad": 71,
+    "wind": 6,
+    "boe": 10,
+    "grad": 54,
     "modell": "ch2"
    },
    {
@@ -3936,17 +2928,17 @@
     "datum": "2026-12-07",
     "stunde": 8,
     "wind": 7,
-    "boe": 12,
-    "grad": 73,
+    "boe": 11,
+    "grad": 61,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T09:00",
     "datum": "2026-12-07",
     "stunde": 9,
-    "wind": 7,
-    "boe": 12,
-    "grad": 78,
+    "wind": 8,
+    "boe": 13,
+    "grad": 56,
     "modell": "ch2"
    },
    {
@@ -3954,271 +2946,145 @@
     "datum": "2026-12-07",
     "stunde": 10,
     "wind": 8,
-    "boe": 14,
-    "grad": 78,
+    "boe": 13,
+    "grad": 59,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T11:00",
     "datum": "2026-12-07",
     "stunde": 11,
-    "wind": 9,
-    "boe": 15,
-    "grad": 69,
+    "wind": 7,
+    "boe": 12,
+    "grad": 59,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 9,
-    "boe": 15,
-    "grad": 58,
+    "wind": 7,
+    "boe": 12,
+    "grad": 56,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 9,
-    "boe": 15,
-    "grad": 52,
+    "wind": 7,
+    "boe": 12,
+    "grad": 54,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 9,
-    "boe": 15,
-    "grad": 48,
+    "wind": 7,
+    "boe": 12,
+    "grad": 54,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 10,
-    "boe": 15,
-    "grad": 46,
+    "wind": 6,
+    "boe": 12,
+    "grad": 57,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 9,
-    "boe": 15,
-    "grad": 48,
+    "wind": 5,
+    "boe": 10,
+    "grad": 58,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 7,
-    "boe": 13,
-    "grad": 60,
+    "wind": 3,
+    "boe": 8,
+    "grad": 74,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T18:00",
     "datum": "2026-12-07",
     "stunde": 18,
-    "wind": 6,
-    "boe": 11,
-    "grad": 76,
+    "wind": 3,
+    "boe": 5,
+    "grad": 98,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 7,
-    "boe": 11,
-    "grad": 82,
+    "wind": 3,
+    "boe": 5,
+    "grad": 110,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 6,
-    "boe": 11,
-    "grad": 83,
+    "wind": 2,
+    "boe": 5,
+    "grad": 121,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 5,
-    "boe": 10,
-    "grad": 88,
+    "wind": 2,
+    "boe": 4,
+    "grad": 149,
     "modell": "ch2"
    }
   ],
   "vully": [
    {
-    "zeit": "2026-12-04T08:00",
-    "datum": "2026-12-04",
-    "stunde": 8,
-    "wind": 2,
-    "boe": 4,
-    "grad": 63,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T09:00",
-    "datum": "2026-12-04",
-    "stunde": 9,
-    "wind": 2,
-    "boe": 5,
-    "grad": 76,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T10:00",
-    "datum": "2026-12-04",
-    "stunde": 10,
-    "wind": 3,
-    "boe": 5,
-    "grad": 65,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T11:00",
-    "datum": "2026-12-04",
-    "stunde": 11,
-    "wind": 2,
-    "boe": 5,
-    "grad": 66,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T12:00",
-    "datum": "2026-12-04",
-    "stunde": 12,
-    "wind": 3,
-    "boe": 5,
-    "grad": 67,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T13:00",
-    "datum": "2026-12-04",
-    "stunde": 13,
-    "wind": 2,
-    "boe": 6,
-    "grad": 85,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T14:00",
-    "datum": "2026-12-04",
-    "stunde": 14,
-    "wind": 3,
-    "boe": 6,
-    "grad": 58,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T15:00",
-    "datum": "2026-12-04",
-    "stunde": 15,
-    "wind": 2,
-    "boe": 5,
-    "grad": 56,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T16:00",
-    "datum": "2026-12-04",
-    "stunde": 16,
-    "wind": 2,
-    "boe": 4,
-    "grad": 45,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T17:00",
-    "datum": "2026-12-04",
-    "stunde": 17,
-    "wind": 2,
-    "boe": 4,
-    "grad": 41,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T18:00",
-    "datum": "2026-12-04",
-    "stunde": 18,
-    "wind": 2,
-    "boe": 3,
-    "grad": 24,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T19:00",
-    "datum": "2026-12-04",
-    "stunde": 19,
-    "wind": 2,
-    "boe": 3,
-    "grad": 27,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T20:00",
-    "datum": "2026-12-04",
-    "stunde": 20,
-    "wind": 1,
-    "boe": 2,
-    "grad": 56,
-    "modell": "ch1"
-   },
-   {
-    "zeit": "2026-12-04T21:00",
-    "datum": "2026-12-04",
-    "stunde": 21,
-    "wind": 1,
-    "boe": 2,
-    "grad": 112,
-    "modell": "ch1"
-   },
-   {
     "zeit": "2026-12-05T08:00",
     "datum": "2026-12-05",
     "stunde": 8,
-    "wind": 2,
-    "boe": 5,
-    "grad": 61,
+    "wind": 3,
+    "boe": 4,
+    "grad": 63,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T09:00",
     "datum": "2026-12-05",
     "stunde": 9,
-    "wind": 4,
-    "boe": 5,
-    "grad": 54,
+    "wind": 3,
+    "boe": 4,
+    "grad": 58,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T10:00",
     "datum": "2026-12-05",
     "stunde": 10,
-    "wind": 2,
+    "wind": 3,
     "boe": 5,
-    "grad": 63,
+    "grad": 74,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T11:00",
     "datum": "2026-12-05",
     "stunde": 11,
-    "wind": 1,
-    "boe": 4,
-    "grad": 63,
+    "wind": 2,
+    "boe": 5,
+    "grad": 83,
     "modell": "ch1"
    },
    {
@@ -4226,116 +3092,116 @@
     "datum": "2026-12-05",
     "stunde": 12,
     "wind": 4,
-    "boe": 6,
-    "grad": 60,
+    "boe": 7,
+    "grad": 65,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T13:00",
     "datum": "2026-12-05",
     "stunde": 13,
-    "wind": 2,
-    "boe": 6,
-    "grad": 61,
+    "wind": 3,
+    "boe": 8,
+    "grad": 63,
     "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T14:00",
     "datum": "2026-12-05",
     "stunde": 14,
-    "wind": 4,
-    "boe": 6,
-    "grad": 58,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 5,
+    "grad": 72,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T15:00",
     "datum": "2026-12-05",
     "stunde": 15,
-    "wind": 4,
-    "boe": 7,
-    "grad": 59,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 65,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T16:00",
     "datum": "2026-12-05",
     "stunde": 16,
     "wind": 4,
-    "boe": 7,
-    "grad": 54,
-    "modell": "ch2"
+    "boe": 6,
+    "grad": 56,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T17:00",
     "datum": "2026-12-05",
     "stunde": 17,
-    "wind": 5,
-    "boe": 9,
-    "grad": 42,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 45,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T18:00",
     "datum": "2026-12-05",
     "stunde": 18,
-    "wind": 5,
-    "boe": 10,
-    "grad": 44,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 43,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T19:00",
     "datum": "2026-12-05",
     "stunde": 19,
-    "wind": 5,
-    "boe": 10,
-    "grad": 45,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 6,
+    "grad": 37,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T20:00",
     "datum": "2026-12-05",
     "stunde": 20,
-    "wind": 5,
-    "boe": 11,
-    "grad": 45,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 5,
+    "grad": 48,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-05T21:00",
     "datum": "2026-12-05",
     "stunde": 21,
-    "wind": 5,
-    "boe": 11,
-    "grad": 45,
-    "modell": "ch2"
+    "wind": 3,
+    "boe": 5,
+    "grad": 73,
+    "modell": "ch1"
    },
    {
     "zeit": "2026-12-06T08:00",
     "datum": "2026-12-06",
     "stunde": 8,
-    "wind": 6,
-    "boe": 9,
-    "grad": 34,
+    "wind": 5,
+    "boe": 10,
+    "grad": 42,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T09:00",
     "datum": "2026-12-06",
     "stunde": 9,
-    "wind": 6,
+    "wind": 5,
     "boe": 10,
-    "grad": 33,
+    "grad": 48,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T10:00",
     "datum": "2026-12-06",
     "stunde": 10,
-    "wind": 6,
+    "wind": 5,
     "boe": 10,
-    "grad": 36,
+    "grad": 53,
     "modell": "ch2"
    },
    {
@@ -4343,8 +3209,8 @@
     "datum": "2026-12-06",
     "stunde": 11,
     "wind": 5,
-    "boe": 10,
-    "grad": 46,
+    "boe": 9,
+    "grad": 54,
     "modell": "ch2"
    },
    {
@@ -4352,8 +3218,8 @@
     "datum": "2026-12-06",
     "stunde": 12,
     "wind": 5,
-    "boe": 10,
-    "grad": 48,
+    "boe": 9,
+    "grad": 54,
     "modell": "ch2"
    },
    {
@@ -4362,7 +3228,7 @@
     "stunde": 13,
     "wind": 5,
     "boe": 9,
-    "grad": 54,
+    "grad": 53,
     "modell": "ch2"
    },
    {
@@ -4370,17 +3236,17 @@
     "datum": "2026-12-06",
     "stunde": 14,
     "wind": 5,
-    "boe": 8,
-    "grad": 57,
+    "boe": 10,
+    "grad": 52,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T15:00",
     "datum": "2026-12-06",
     "stunde": 15,
-    "wind": 4,
-    "boe": 8,
-    "grad": 52,
+    "wind": 5,
+    "boe": 9,
+    "grad": 51,
     "modell": "ch2"
    },
    {
@@ -4388,8 +3254,8 @@
     "datum": "2026-12-06",
     "stunde": 16,
     "wind": 4,
-    "boe": 8,
-    "grad": 49,
+    "boe": 9,
+    "grad": 51,
     "modell": "ch2"
    },
    {
@@ -4397,25 +3263,25 @@
     "datum": "2026-12-06",
     "stunde": 17,
     "wind": 4,
-    "boe": 8,
-    "grad": 39,
+    "boe": 7,
+    "grad": 43,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T18:00",
     "datum": "2026-12-06",
     "stunde": 18,
-    "wind": 4,
+    "wind": 5,
     "boe": 8,
-    "grad": 36,
+    "grad": 48,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T19:00",
     "datum": "2026-12-06",
     "stunde": 19,
-    "wind": 4,
-    "boe": 8,
+    "wind": 5,
+    "boe": 9,
     "grad": 43,
     "modell": "ch2"
    },
@@ -4423,107 +3289,107 @@
     "zeit": "2026-12-06T20:00",
     "datum": "2026-12-06",
     "stunde": 20,
-    "wind": 4,
-    "boe": 9,
-    "grad": 45,
+    "wind": 5,
+    "boe": 10,
+    "grad": 34,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-06T21:00",
     "datum": "2026-12-06",
     "stunde": 21,
-    "wind": 4,
-    "boe": 9,
-    "grad": 35,
+    "wind": 5,
+    "boe": 10,
+    "grad": 39,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T08:00",
     "datum": "2026-12-07",
     "stunde": 8,
-    "wind": 7,
-    "boe": 16,
-    "grad": 42,
+    "wind": 6,
+    "boe": 10,
+    "grad": 48,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T09:00",
     "datum": "2026-12-07",
     "stunde": 9,
-    "wind": 8,
-    "boe": 18,
-    "grad": 45,
+    "wind": 6,
+    "boe": 10,
+    "grad": 42,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T10:00",
     "datum": "2026-12-07",
     "stunde": 10,
-    "wind": 9,
-    "boe": 19,
-    "grad": 51,
+    "wind": 6,
+    "boe": 10,
+    "grad": 49,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T11:00",
     "datum": "2026-12-07",
     "stunde": 11,
-    "wind": 9,
-    "boe": 19,
-    "grad": 53,
+    "wind": 6,
+    "boe": 11,
+    "grad": 52,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T12:00",
     "datum": "2026-12-07",
     "stunde": 12,
-    "wind": 9,
-    "boe": 18,
-    "grad": 50,
+    "wind": 6,
+    "boe": 10,
+    "grad": 55,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T13:00",
     "datum": "2026-12-07",
     "stunde": 13,
-    "wind": 9,
-    "boe": 16,
-    "grad": 47,
+    "wind": 6,
+    "boe": 10,
+    "grad": 54,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T14:00",
     "datum": "2026-12-07",
     "stunde": 14,
-    "wind": 10,
-    "boe": 17,
-    "grad": 46,
+    "wind": 5,
+    "boe": 10,
+    "grad": 56,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T15:00",
     "datum": "2026-12-07",
     "stunde": 15,
-    "wind": 10,
-    "boe": 17,
-    "grad": 46,
+    "wind": 4,
+    "boe": 9,
+    "grad": 60,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T16:00",
     "datum": "2026-12-07",
     "stunde": 16,
-    "wind": 9,
-    "boe": 18,
-    "grad": 43,
+    "wind": 4,
+    "boe": 8,
+    "grad": 53,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T17:00",
     "datum": "2026-12-07",
     "stunde": 17,
-    "wind": 9,
-    "boe": 18,
+    "wind": 4,
+    "boe": 8,
     "grad": 39,
     "modell": "ch2"
    },
@@ -4531,35 +3397,35 @@
     "zeit": "2026-12-07T18:00",
     "datum": "2026-12-07",
     "stunde": 18,
-    "wind": 8,
-    "boe": 18,
-    "grad": 42,
+    "wind": 4,
+    "boe": 8,
+    "grad": 43,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T19:00",
     "datum": "2026-12-07",
     "stunde": 19,
-    "wind": 7,
-    "boe": 16,
-    "grad": 42,
+    "wind": 3,
+    "boe": 8,
+    "grad": 45,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T20:00",
     "datum": "2026-12-07",
     "stunde": 20,
-    "wind": 6,
-    "boe": 16,
-    "grad": 42,
+    "wind": 2,
+    "boe": 7,
+    "grad": 52,
     "modell": "ch2"
    },
    {
     "zeit": "2026-12-07T21:00",
     "datum": "2026-12-07",
     "stunde": 21,
-    "wind": 4,
-    "boe": 13,
+    "wind": 1,
+    "boe": 5,
     "grad": 53,
     "modell": "ch2"
    }
