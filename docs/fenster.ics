@@ -8,31 +8,14 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:estavayer-2026-12-09-18@seewind
-DTSTAMP:20261207T163218Z
-DTSTART:20261209T170000Z
-DTEND:20261209T190000Z
-SUMMARY:#2 Wingfoil Estavayer — 12 kn W
-DESCRIPTION:Estavayer-le-Lac · Neuenburgersee\n12 kn Mittelwind\, Böen 19
-  kn\, Richtung W\nFenster 18–20 Uhr (2 h)\, Modell ICON-CH2\nBewertung 3
- 1/100 — Wind 6\, Dauer 8\, Böen 12\, Nähe 5\nPrognose\, keine Zusage 
- — vor der Fahrt nochmal nachsehen.
-LOCATION:Estavayer-le-Lac\, Neuenburgersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.848;6.848
-END:VEVENT
-BEGIN:VEVENT
-UID:yvonand-2026-12-10-16@seewind
-DTSTAMP:20261207T163218Z
-DTSTART:20261210T150000Z
+UID:yvonand-2026-12-10-13@seewind
+DTSTAMP:20261208T035738Z
+DTSTART:20261210T120000Z
 DTEND:20261210T210000Z
-SUMMARY:#1 Wingfoil Yvonand — 16 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n16 kn Mittelwind\, Böen 28 kn\, Ric
- htung SW\nFenster 16–22 Uhr (6 h)\, Modell ICON-CH2\nBewertung 68/100 
- — Wind 31\, Dauer 25\, Böen 8\, Nähe 3\nPrognose\, keine Zusage — vo
+SUMMARY:#1 Wingfoil Yvonand — 19 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n19 kn Mittelwind\, Böen 34 kn\, Ric
+ htung SW\nFenster 13–22 Uhr (9 h)\, Modell ICON-CH2\nBewertung 88/100 
+ — Wind 50\, Dauer 25\, Böen 8\, Nähe 5\nPrognose\, keine Zusage — vo
  r der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
