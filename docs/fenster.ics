@@ -7,38 +7,4 @@ X-WR-CALNAME:Seewind — Windfenster
 X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
-BEGIN:VEVENT
-UID:neuhaus-2026-12-11-18@seewind
-DTSTAMP:20261211T072604Z
-DTSTART:20261211T170000Z
-DTEND:20261211T190000Z
-SUMMARY:#1 Wingfoil Neuhaus — 15 kn SW
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n15 kn Mittelwind\, Böen 29 
- kn\, Richtung SW\nFenster 18–20 Uhr (2 h)\, Modell ICON-CH1\nBewertung 4
- 8/100 — Wind 25\, Dauer 8\, Böen 5\, Nähe 10\nPrognose\, keine Zusage 
- — vor der Fahrt nochmal nachsehen.
-LOCATION:Neuhaus / Interlaken\, Thunersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.685;7.818
-END:VEVENT
-BEGIN:VEVENT
-UID:erlach-2026-12-11-18@seewind
-DTSTAMP:20261211T072604Z
-DTSTART:20261211T170000Z
-DTEND:20261211T190000Z
-SUMMARY:#2 Wingfoil Erlach — 13 kn NW
-DESCRIPTION:Erlach / Lüscherz · Bielersee\n13 kn Mittelwind\, Böen 22 kn
- \, Richtung NW\nFenster 18–20 Uhr (2 h)\, Modell ICON-CH1\nBewertung 40/
- 100 — Wind 13\, Dauer 8\, Böen 10\, Nähe 10\nPrognose\, keine Zusage 
- — vor der Fahrt nochmal nachsehen.
-LOCATION:Erlach / Lüscherz\, Bielersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:47.045;7.095
-END:VEVENT
 END:VCALENDAR
