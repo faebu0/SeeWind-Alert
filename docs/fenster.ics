@@ -8,15 +8,15 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:yvonand-2026-12-19-11@seewind
-DTSTAMP:20261216T154326Z
-DTSTART:20261219T100000Z
-DTEND:20261219T120000Z
-SUMMARY:#1 Wingfoil Yvonand — 14 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n14 kn Mittelwind\, Böen 26 kn\, Ric
- htung SW\nFenster 11–13 Uhr (2 h)\, Modell ICON-CH2\nBewertung 37/100 
- — Wind 19\, Dauer 8\, Böen 6\, Nähe 3\nPrognose\, keine Zusage — vor
-  der Fahrt nochmal nachsehen.
+UID:yvonand-2026-12-19-12@seewind
+DTSTAMP:20261216T222859Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:#1 Wingfoil Yvonand — 11 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n11 kn Mittelwind\, Böen 20 kn\, Ric
+ htung SW\nFenster 12–14 Uhr (2 h)\, Modell ICON-CH2\nBewertung 18/100 
+ — Wind 0\, Dauer 8\, Böen 7\, Nähe 3\nPrognose\, keine Zusage — vor 
+ der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
