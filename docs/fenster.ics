@@ -8,20 +8,37 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:yvonand-2026-12-20-17@seewind
-DTSTAMP:20261218T192741Z
-DTSTART:20261220T160000Z
-DTEND:20261220T210000Z
-SUMMARY:#1 Wingfoil Yvonand — 17 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n17 kn Mittelwind\, Böen 30 kn\, Ric
- htung SW\nFenster 17–22 Uhr (5 h)\, Modell ICON-CH2\nBewertung 71/100 
- — Wind 38\, Dauer 21\, Böen 8\, Nähe 5\nPrognose\, keine Zusage — vo
- r der Fahrt nochmal nachsehen.
-LOCATION:Yvonand\, Neuenburgersee
+UID:thun-gwatt-2026-12-20-08@seewind
+DTSTAMP:20261219T102459Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:#1 Wingfoil Thun — 14 kn SO
+DESCRIPTION:Thun / Gwatt · Thunersee\n14 kn Mittelwind\, Böen 26 kn\, Ric
+ htung SO\nFenster 08–10 Uhr (2 h)\, Modell ICON-CH1\nBewertung 42/100 
+ — Wind 19\, Dauer 8\, Böen 6\, Nähe 8\nPrognose\, keine Zusage — vor
+  der Fahrt nochmal nachsehen.
+LOCATION:Thun / Gwatt\, Thunersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 CATEGORIES:Wingfoil
 SEQUENCE:0
-GEO:46.8;6.74
+GEO:46.7178;7.6335
+END:VEVENT
+BEGIN:VEVENT
+UID:spiez-2026-12-20-08@seewind
+DTSTAMP:20261219T102459Z
+DTSTART:20261220T070000Z
+DTEND:20261220T100000Z
+SUMMARY:#2 Wingfoil Spiez — 13 kn SO
+DESCRIPTION:Spiez / Faulensee · Thunersee\n13 kn Mittelwind\, Böen 26 kn\
+ , Richtung SO\nFenster 08–11 Uhr (3 h)\, Modell ICON-CH1\nBewertung 37/1
+ 00 — Wind 13\, Dauer 13\, Böen 4\, Nähe 8\nPrognose\, keine Zusage —
+  vor der Fahrt nochmal nachsehen.
+LOCATION:Spiez / Faulensee\, Thunersee
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+CATEGORIES:Wingfoil
+SEQUENCE:0
+GEO:46.6815;7.674
 END:VEVENT
 END:VCALENDAR
