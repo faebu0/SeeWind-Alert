@@ -7,4 +7,21 @@ X-WR-CALNAME:Seewind — Windfenster
 X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:estavayer-2026-12-24-12@seewind
+DTSTAMP:20261222T122013Z
+DTSTART:20261224T110000Z
+DTEND:20261224T150000Z
+SUMMARY:#1 Wingfoil Estavayer — 12 kn W
+DESCRIPTION:Estavayer-le-Lac · Neuenburgersee\n12 kn Mittelwind\, Böen 18
+  kn\, Richtung W\nFenster 12–16 Uhr (4 h)\, Modell ICON-CH2\nBewertung 4
+ 1/100 — Wind 6\, Dauer 17\, Böen 13\, Nähe 5\nPrognose\, keine Zusage 
+ — vor der Fahrt nochmal nachsehen.
+LOCATION:Estavayer-le-Lac\, Neuenburgersee
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+CATEGORIES:Wingfoil
+SEQUENCE:0
+GEO:46.848;6.848
+END:VEVENT
 END:VCALENDAR
