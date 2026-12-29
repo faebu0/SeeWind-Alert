@@ -8,31 +8,14 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:yvonand-2026-12-30-20@seewind
-DTSTAMP:20261229T131335Z
-DTSTART:20261230T190000Z
-DTEND:20261230T210000Z
-SUMMARY:Wingfoil Yvonand — 14 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n14 kn Mittelwind\, Böen 24 kn\, Ric
- htung SW\nFenster 20–22 Uhr (2 h)\, Modell ICON-CH2\nBewertung 44/100 
- — Wind 19\, Dauer 8\, Böen 9\, Nähe 8\nPrognose\, keine Zusage — vor
-  der Fahrt nochmal nachsehen.
-LOCATION:Yvonand\, Neuenburgersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.8;6.74
-END:VEVENT
-BEGIN:VEVENT
 UID:yvonand-2026-12-31-08@seewind
-DTSTAMP:20261229T131335Z
+DTSTAMP:20261229T214156Z
 DTSTART:20261231T070000Z
-DTEND:20261231T130000Z
-SUMMARY:#1 Wingfoil Yvonand — 20 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n20 kn Mittelwind\, Böen 33 kn\, Ric
- htung SW\nFenster 08–14 Uhr (6 h)\, Modell ICON-CH2\nBewertung 88/100 
- — Wind 48\, Dauer 25\, Böen 10\, Nähe 5\nPrognose\, keine Zusage — v
+DTEND:20261231T100000Z
+SUMMARY:Wingfoil Yvonand — 13 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n13 kn Mittelwind\, Böen 22 kn\, Ric
+ htung SW\nFenster 08–11 Uhr (3 h)\, Modell ICON-CH2\nBewertung 40/100 
+ — Wind 13\, Dauer 13\, Böen 10\, Nähe 5\nPrognose\, keine Zusage — v
  or der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
@@ -42,48 +25,14 @@ SEQUENCE:0
 GEO:46.8;6.74
 END:VEVENT
 BEGIN:VEVENT
-UID:erlach-2026-12-31-15@seewind
-DTSTAMP:20261229T131335Z
-DTSTART:20261231T140000Z
-DTEND:20261231T160000Z
-SUMMARY:Wingfoil Erlach — 15 kn W
-DESCRIPTION:Erlach / Lüscherz · Bielersee\n15 kn Mittelwind\, Böen 28 kn
- \, Richtung W\nFenster 15–17 Uhr (2 h)\, Modell ICON-CH2\nBewertung 45/1
- 00 — Wind 25\, Dauer 8\, Böen 6\, Nähe 5\nPrognose\, keine Zusage — 
- vor der Fahrt nochmal nachsehen.
-LOCATION:Erlach / Lüscherz\, Bielersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:47.045;7.095
-END:VEVENT
-BEGIN:VEVENT
-UID:yvonand-2026-12-31-15@seewind
-DTSTAMP:20261229T131335Z
-DTSTART:20261231T140000Z
-DTEND:20261231T180000Z
-SUMMARY:Wingfoil Yvonand — 15 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n15 kn Mittelwind\, Böen 23 kn\, Ric
- htung SW\nFenster 15–19 Uhr (4 h)\, Modell ICON-CH2\nBewertung 59/100 
- — Wind 25\, Dauer 17\, Böen 12\, Nähe 5\nPrognose\, keine Zusage — v
- or der Fahrt nochmal nachsehen.
-LOCATION:Yvonand\, Neuenburgersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.8;6.74
-END:VEVENT
-BEGIN:VEVENT
-UID:yvonand-2026-12-31-20@seewind
-DTSTAMP:20261229T131335Z
-DTSTART:20261231T190000Z
+UID:yvonand-2026-12-31-14@seewind
+DTSTAMP:20261229T214156Z
+DTSTART:20261231T130000Z
 DTEND:20261231T210000Z
-SUMMARY:Wingfoil Yvonand — 14 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n14 kn Mittelwind\, Böen 21 kn\, Ric
- htung SW\nFenster 20–22 Uhr (2 h)\, Modell ICON-CH2\nBewertung 45/100 
- — Wind 19\, Dauer 8\, Böen 13\, Nähe 5\nPrognose\, keine Zusage — vo
+SUMMARY:#3 Wingfoil Yvonand — 15 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n15 kn Mittelwind\, Böen 26 kn\, Ric
+ htung SW\nFenster 14–22 Uhr (8 h)\, Modell ICON-CH2\nBewertung 64/100 
+ — Wind 25\, Dauer 25\, Böen 9\, Nähe 5\nPrognose\, keine Zusage — vo
  r der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
@@ -94,13 +43,13 @@ GEO:46.8;6.74
 END:VEVENT
 BEGIN:VEVENT
 UID:yvonand-2027-01-01-08@seewind
-DTSTAMP:20261229T131335Z
+DTSTAMP:20261229T214156Z
 DTSTART:20270101T070000Z
-DTEND:20270101T210000Z
-SUMMARY:#3 Wingfoil Yvonand — 31 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n31 kn Mittelwind\, Böen 57 kn\, Ric
- htung SW\nFenster 08–22 Uhr (14 h)\, Modell ICON-CH2\nBewertung 65/100 
- — Wind 30\, Dauer 25\, Böen 7\, Nähe 3\nPrognose\, keine Zusage — vo
+DTEND:20270101T190000Z
+SUMMARY:#2 Wingfoil Yvonand — 29 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n29 kn Mittelwind\, Böen 51 kn\, Ric
+ htung SW\nFenster 08–20 Uhr (12 h)\, Modell ICON-CH2\nBewertung 66/100 
+ — Wind 30\, Dauer 25\, Böen 8\, Nähe 3\nPrognose\, keine Zusage — vo
  r der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
@@ -111,13 +60,13 @@ GEO:46.8;6.74
 END:VEVENT
 BEGIN:VEVENT
 UID:neuhaus-2027-01-01-17@seewind
-DTSTAMP:20261229T131335Z
+DTSTAMP:20261229T214156Z
 DTSTART:20270101T160000Z
 DTEND:20270101T210000Z
-SUMMARY:#2 Wingfoil Neuhaus — 21 kn SW
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n21 kn Mittelwind\, Böen 47 
- kn\, Richtung SW\nFenster 17–22 Uhr (5 h)\, Modell ICON-CH2\nBewertung 7
- 0/100 — Wind 46\, Dauer 21\, Böen 0\, Nähe 3\nPrognose\, keine Zusage 
+SUMMARY:#1 Wingfoil Neuhaus — 17 kn SW
+DESCRIPTION:Neuhaus / Interlaken · Thunersee\n17 kn Mittelwind\, Böen 32 
+ kn\, Richtung SW\nFenster 17–22 Uhr (5 h)\, Modell ICON-CH2\nBewertung 6
+ 7/100 — Wind 38\, Dauer 21\, Böen 6\, Nähe 3\nPrognose\, keine Zusage 
  — vor der Fahrt nochmal nachsehen.
 LOCATION:Neuhaus / Interlaken\, Thunersee
 TRANSP:OPAQUE
@@ -125,22 +74,5 @@ X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 CATEGORIES:Wingfoil
 SEQUENCE:0
 GEO:46.685;7.818
-END:VEVENT
-BEGIN:VEVENT
-UID:boenigen-2027-01-01-20@seewind
-DTSTAMP:20261229T131335Z
-DTSTART:20270101T190000Z
-DTEND:20270101T210000Z
-SUMMARY:Wingfoil Boenigen — 15 kn SW
-DESCRIPTION:Bönigen · Brienzersee\n15 kn Mittelwind\, Böen 31 kn\, Richt
- ung SW\nFenster 20–22 Uhr (2 h)\, Modell ICON-CH2\nBewertung 39/100 — 
- Wind 25\, Dauer 8\, Böen 2\, Nähe 3\nPrognose\, keine Zusage — vor der
-  Fahrt nochmal nachsehen.
-LOCATION:Bönigen\, Brienzersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.688;7.889
 END:VEVENT
 END:VCALENDAR
