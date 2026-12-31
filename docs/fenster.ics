@@ -8,15 +8,15 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:yvonand-2026-12-31-08@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20261231T070000Z
+UID:yvonand-2026-12-31-13@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20261231T120000Z
 DTEND:20261231T150000Z
-SUMMARY:#1 Wingfoil Yvonand — 20 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n20 kn Mittelwind\, Böen 35 kn\, Ric
- htung SW\nFenster 08–16 Uhr (8 h)\, Modell ICON-CH1\nBewertung 89/100 
- — Wind 48\, Dauer 25\, Böen 8\, Nähe 8\nPrognose\, keine Zusage — vo
- r der Fahrt nochmal nachsehen.
+SUMMARY:Wingfoil Yvonand — 16 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n16 kn Mittelwind\, Böen 30 kn\, Ric
+ htung SW\nFenster 13–16 Uhr (3 h)\, Modell ICON-CH1\nBewertung 60/100 
+ — Wind 31\, Dauer 13\, Böen 6\, Nähe 10\nPrognose\, keine Zusage — v
+ or der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
@@ -25,14 +25,48 @@ SEQUENCE:0
 GEO:46.8;6.74
 END:VEVENT
 BEGIN:VEVENT
-UID:neuhaus-2026-12-31-11@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20261231T100000Z
-DTEND:20261231T120000Z
-SUMMARY:Wingfoil Neuhaus — 15 kn W
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n15 kn Mittelwind\, Böen 41 
- kn\, Richtung W\nFenster 11–13 Uhr (2 h)\, Modell ICON-CH1\nBewertung 41
- /100 — Wind 25\, Dauer 8\, Böen 0\, Nähe 8\nPrognose\, keine Zusage 
+UID:vully-2026-12-31-13@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20261231T120000Z
+DTEND:20261231T150000Z
+SUMMARY:Wingfoil Vully — 14 kn W
+DESCRIPTION:Praz / Vully · Murtensee\n14 kn Mittelwind\, Böen 27 kn\, Ric
+ htung W\nFenster 13–16 Uhr (3 h)\, Modell ICON-CH1\nBewertung 46/100 —
+  Wind 19\, Dauer 13\, Böen 5\, Nähe 10\nPrognose\, keine Zusage — vor 
+ der Fahrt nochmal nachsehen.
+LOCATION:Praz / Vully\, Murtensee
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+CATEGORIES:Wingfoil
+SEQUENCE:0
+GEO:46.945;7.077
+END:VEVENT
+BEGIN:VEVENT
+UID:yvonand-2026-12-31-19@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:#3 Wingfoil Yvonand — 16 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n16 kn Mittelwind\, Böen 28 kn\, Ric
+ htung SW\nFenster 19–22 Uhr (3 h)\, Modell ICON-CH1\nBewertung 62/100 
+ — Wind 31\, Dauer 13\, Böen 8\, Nähe 10\nPrognose\, keine Zusage — v
+ or der Fahrt nochmal nachsehen.
+LOCATION:Yvonand\, Neuenburgersee
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+CATEGORIES:Wingfoil
+SEQUENCE:0
+GEO:46.8;6.74
+END:VEVENT
+BEGIN:VEVENT
+UID:neuhaus-2027-01-01-08@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20270101T070000Z
+DTEND:20270101T090000Z
+SUMMARY:Wingfoil Neuhaus — 12 kn NW
+DESCRIPTION:Neuhaus / Interlaken · Thunersee\n12 kn Mittelwind\, Böen 22 
+ kn\, Richtung NW\nFenster 08–10 Uhr (2 h)\, Modell ICON-CH1\nBewertung 2
+ 9/100 — Wind 6\, Dauer 8\, Böen 7\, Nähe 8\nPrognose\, keine Zusage 
  — vor der Fahrt nochmal nachsehen.
 LOCATION:Neuhaus / Interlaken\, Thunersee
 TRANSP:OPAQUE
@@ -42,32 +76,15 @@ SEQUENCE:0
 GEO:46.685;7.818
 END:VEVENT
 BEGIN:VEVENT
-UID:boenigen-2026-12-31-11@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20261231T100000Z
-DTEND:20261231T120000Z
-SUMMARY:Wingfoil Boenigen — 14 kn W
-DESCRIPTION:Bönigen · Brienzersee\n14 kn Mittelwind\, Böen 19 kn\, Richt
- ung W\nFenster 11–13 Uhr (2 h)\, Modell ICON-CH1\nBewertung 50/100 — W
- ind 19\, Dauer 8\, Böen 15\, Nähe 8\nPrognose\, keine Zusage — vor der
-  Fahrt nochmal nachsehen.
-LOCATION:Bönigen\, Brienzersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.688;7.889
-END:VEVENT
-BEGIN:VEVENT
-UID:yvonand-2026-12-31-18@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20261231T170000Z
-DTEND:20261231T190000Z
-SUMMARY:Wingfoil Yvonand — 15 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n15 kn Mittelwind\, Böen 27 kn\, Ric
- htung SW\nFenster 18–20 Uhr (2 h)\, Modell ICON-CH1\nBewertung 49/100 
- — Wind 25\, Dauer 8\, Böen 8\, Nähe 8\nPrognose\, keine Zusage — vor
-  der Fahrt nochmal nachsehen.
+UID:yvonand-2027-01-01-08@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20270101T070000Z
+DTEND:20270101T210000Z
+SUMMARY:#2 Wingfoil Yvonand — 29 kn SW
+DESCRIPTION:Yvonand · Neuenburgersee\n29 kn Mittelwind\, Böen 53 kn\, Ric
+ htung SW\nFenster 08–22 Uhr (14 h)\, Modell ICON-CH1/ICON-CH2\nBewertung
+  70/100 — Wind 30\, Dauer 25\, Böen 7\, Nähe 8\nPrognose\, keine Zusag
+ e — vor der Fahrt nochmal nachsehen.
 LOCATION:Yvonand\, Neuenburgersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
@@ -76,15 +93,15 @@ SEQUENCE:0
 GEO:46.8;6.74
 END:VEVENT
 BEGIN:VEVENT
-UID:neuhaus-2026-12-31-19@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20261231T180000Z
-DTEND:20261231T200000Z
-SUMMARY:Wingfoil Neuhaus — 12 kn W
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n12 kn Mittelwind\, Böen 24 
- kn\, Richtung W\nFenster 19–21 Uhr (2 h)\, Modell ICON-CH1\nBewertung 26
- /100 — Wind 6\, Dauer 8\, Böen 4\, Nähe 8\nPrognose\, keine Zusage —
-  vor der Fahrt nochmal nachsehen.
+UID:neuhaus-2027-01-01-15@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20270101T140000Z
+DTEND:20270101T210000Z
+SUMMARY:#1 Wingfoil Neuhaus — 18 kn SW
+DESCRIPTION:Neuhaus / Interlaken · Thunersee\n18 kn Mittelwind\, Böen 35 
+ kn\, Richtung SW\nFenster 15–22 Uhr (7 h)\, Modell ICON-CH1/ICON-CH2\nBe
+ wertung 82/100 — Wind 44\, Dauer 25\, Böen 5\, Nähe 8\nPrognose\, kein
+ e Zusage — vor der Fahrt nochmal nachsehen.
 LOCATION:Neuhaus / Interlaken\, Thunersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
@@ -93,31 +110,14 @@ SEQUENCE:0
 GEO:46.685;7.818
 END:VEVENT
 BEGIN:VEVENT
-UID:yvonand-2027-01-01-08@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20270101T070000Z
-DTEND:20270101T210000Z
-SUMMARY:#2 Wingfoil Yvonand — 29 kn SW
-DESCRIPTION:Yvonand · Neuenburgersee\n29 kn Mittelwind\, Böen 53 kn\, Ric
- htung SW\nFenster 08–22 Uhr (14 h)\, Modell ICON-CH2\nBewertung 67/100 
- — Wind 30\, Dauer 25\, Böen 7\, Nähe 5\nPrognose\, keine Zusage — vo
- r der Fahrt nochmal nachsehen.
-LOCATION:Yvonand\, Neuenburgersee
-TRANSP:OPAQUE
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-CATEGORIES:Wingfoil
-SEQUENCE:0
-GEO:46.8;6.74
-END:VEVENT
-BEGIN:VEVENT
-UID:neuhaus-2027-01-01-16@seewind
-DTSTAMP:20261230T210133Z
-DTSTART:20270101T150000Z
-DTEND:20270101T210000Z
-SUMMARY:#3 Wingfoil Neuhaus — 14 kn SW
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n14 kn Mittelwind\, Böen 27 
- kn\, Richtung SW\nFenster 16–22 Uhr (6 h)\, Modell ICON-CH2\nBewertung 5
- 4/100 — Wind 19\, Dauer 25\, Böen 5\, Nähe 5\nPrognose\, keine Zusage 
+UID:neuhaus-2027-01-03-13@seewind
+DTSTAMP:20261231T124904Z
+DTSTART:20270103T120000Z
+DTEND:20270103T160000Z
+SUMMARY:Wingfoil Neuhaus — 11 kn SW
+DESCRIPTION:Neuhaus / Interlaken · Thunersee\n11 kn Mittelwind\, Böen 17 
+ kn\, Richtung SW\nFenster 13–17 Uhr (4 h)\, Modell ICON-CH2\nBewertung 3
+ 2/100 — Wind 0\, Dauer 17\, Böen 12\, Nähe 3\nPrognose\, keine Zusage 
  — vor der Fahrt nochmal nachsehen.
 LOCATION:Neuhaus / Interlaken\, Thunersee
 TRANSP:OPAQUE
