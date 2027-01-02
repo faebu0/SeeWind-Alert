@@ -8,15 +8,15 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:neuhaus-2027-01-03-12@seewind
-DTSTAMP:20270101T213325Z
-DTSTART:20270103T110000Z
-DTEND:20270103T140000Z
-SUMMARY:#1 Wingfoil Neuhaus — 11 kn SW
-DESCRIPTION:Neuhaus / Interlaken · Thunersee\n11 kn Mittelwind\, Böen 18 
- kn\, Richtung SW\nFenster 12–15 Uhr (3 h)\, Modell ICON-CH2\nBewertung 2
- 8/100 — Wind 0\, Dauer 13\, Böen 11\, Nähe 5\nPrognose\, keine Zusage 
- — vor der Fahrt nochmal nachsehen.
+UID:neuhaus-2027-01-02-13@seewind
+DTSTAMP:20270102T115222Z
+DTSTART:20270102T120000Z
+DTEND:20270102T150000Z
+SUMMARY:#1 Wingfoil Neuhaus — 15 kn SW
+DESCRIPTION:Neuhaus / Interlaken · Thunersee\n15 kn Mittelwind\, Böen 19 
+ kn\, Richtung SW\nFenster 13–16 Uhr (3 h)\, Modell ICON-CH1\nBewertung 6
+ 3/100 — Wind 25\, Dauer 13\, Böen 15\, Nähe 10\nPrognose\, keine Zusag
+ e — vor der Fahrt nochmal nachsehen.
 LOCATION:Neuhaus / Interlaken\, Thunersee
 TRANSP:OPAQUE
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
